@@ -28,8 +28,10 @@ com.woden.celestis-3.27.1-patchlab-notoast.apk
 sha256 87100e6481a3c2eed07c94807a823e5dae9a8ee0bf7f7aa546947b8f9e5e9298
 ```
 
-Signed with the pentest key, verified `v1/v2/v3` (`apksigner verify`). It is **not**
-tracked here — rebuild it with `./scripts/build.sh release.apk out/patched.apk`.
+Signed with the pentest key, verified `v1/v2/v3` (`apksigner verify`). Published as a
+Release asset, not a git blob — see
+[v3.27.1-patched](https://github.com/FajarAdiSetyawan/loklok-mod/releases/tag/v3.27.1-patched).
+Rebuild locally with `./scripts/build.sh release.apk out/patched.apk`.
 
 The keystore that produced this exact hash is `work/build/module.keystore`
 (`AB:28:68:EE:…`). It is git-ignored; keep a copy, or a rebuild will sign with a new key and

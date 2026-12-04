@@ -9,8 +9,16 @@ Scope: remove that unauthorized injected overlay from a build we own and documen
 app's own paywall cannot be modified client-side. All results below were verified on a
 physical test device, not inferred from static analysis.
 
-> **No APK binaries are tracked in this repo.** They are large (80–140 MB), and the
-> original is not ours to redistribute. Only hashes, byte offsets and scripts live here.
+> **APK binaries are not committed to git** — they are 80–140 MB, and a 78 MB blob in git
+> history is permanent. They are distributed as **Release assets** instead
+> ([v3.27.1-patched](https://github.com/FajarAdiSetyawan/loklok-mod/releases/tag/v3.27.1-patched)):
+
+| Asset | Bytes | SHA-256 |
+|---|---|---|
+| `release.apk` (pristine original) | 82 002 850 | `bd1af7f0b9731369cf9256918ee90b0acb3c0a31fa5969f75a77e89801f6547f` |
+| `com.woden.celestis-3.27.1-patchlab-notoast.apk` (patched build) | 142 912 332 | `87100e6481a3c2eed07c94807a823e5dae9a8ee0bf7f7aa546947b8f9e5e9298` |
+
+Both were re-downloaded from the release and hash-checked after upload.
 
 ## What is solved
 
@@ -65,8 +73,8 @@ docs/
   ENVIRONMENT.md       tool versions, device, USB flakiness, recovery steps
 ```
 
-`release.apk` and every intermediate build are git-ignored; supply the original locally.
-`work/` is scratch space and also ignored.
+`release.apk` must be present locally to rebuild; fetch it from the release above.
+`work/` is scratch space and is git-ignored.
 
 ## Read next
 

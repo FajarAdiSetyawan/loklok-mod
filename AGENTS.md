@@ -12,8 +12,10 @@ mod ("dpmods") that was injected into it. No build system, no test suite, no lin
 history to lean on. There is nothing to compile except the APK, and the whole pipeline runs
 in about 3 seconds.
 
-APK binaries are **not tracked** (`.gitignore`). They must be supplied locally:
-`release.apk` is the pristine original.
+APK binaries are **not committed** — a 78 MB blob in git history is permanent, and GitHub
+rejects files over 100 MiB anyway. They live as Release assets on the `v3.27.1-patched`
+tag. `release.apk` is the pristine original; fetch it from the release if it is missing
+locally.
 
 ## Layout
 
