@@ -1,0 +1,40 @@
+using JDK: /Applications/Android Studio.app/Contents/jbr/Contents/Home
+using build-tools: /Users/fajaradisetyawan/Library/Android/sdk/build-tools/36.0.0
+== 1/5 apply byte patches ==
+patched classes.dex: 1 dex rename(s)
+patched lib/arm64-v8a/libprotect.so: makeText -> makeTexT
+patched lib/armeabi-v7a/libprotect.so: makeText -> makeTexT
+wrote /var/folders/p0/hlx4bbz56q31fz7ph458_m5c0000gn/T/tmp.Xzy1KmZN2v/patch/replace.json
+next: python3 scripts/rawcopy.py <original.apk> <clean.apk> /var/folders/p0/hlx4bbz56q31fz7ph458_m5c0000gn/T/tmp.Xzy1KmZN2v/patch/replace.json
+== 2/5 tolerant re-copy (original compressed bytes preserved) ==
+EOCD@82002828 cd_off=81518592 cd_size=484236 total=5030
+CD records: 5030
+extracted ok: 5027  failures: 3
+   sigskip:META-INF/ANDROID.RSA
+   sigskip:META-INF/ANDROID.SF
+   sigskip:META-INF/MANIFEST.MF
+written /var/folders/p0/hlx4bbz56q31fz7ph458_m5c0000gn/T/tmp.Xzy1KmZN2v/clean.apk 0628d3a6fe2c72e27179d72bd25a855e59fa787d3047fd09d149c53ce90ec230
+== 3/5 zipalign (16 KB shared-library alignment when supported) ==
+== 4/5 sign ==
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/Users/fajaradisetyawan/Library/Android/sdk/build-tools/36.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/Users/fajaradisetyawan/Library/Android/sdk/build-tools/36.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+Signer #1 certificate DN: CN=Compatibility Test Dev, O=Compatibility Test, C=ID
+Signer #1 certificate SHA-256 digest: e57c81d0a7aab08161016cd7435e37f6f911b7d941ade24a7751abd49069bed2
+Signer #1 certificate SHA-1 digest: a87a88cb8ccbe14b7696fc9e97743b8c77df619a
+Signer #1 certificate MD5 digest: d9c6003b2636fad038556fc56340e080
+WARNING: META-INF/androidx.activity_activity-compose.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+
+== 5/5 compatibility preflight (read-only; warnings do not fail the build) ==
+toolchain: JDK=openjdk version "25.0.4.1" 2026-08-18 build-tools=36.0.0 NDK=28.2.13676358 CMake=3.22.1
+apk: /Users/fajaradisetyawan/.hermes/cache/scratch/phase6-build-tooling-test2.apk pkg=com.woden.celestis abis=arm64-v8a,armeabi-v7a 16kb=WARN zip16kb=PASS x86_64=X86_64_REQUIRES_ARM_TRANSLATION device=n/a issues=['16KB_ELF_NONCOMPLIANT:17']
+
+built: /Users/fajaradisetyawan/.hermes/cache/scratch/phase6-build-tooling-test2.apk
+f6af2821cee81ff0d7d4fcff3f1712a469993081a7d715a945e5c97184f64bd1  /Users/fajaradisetyawan/.hermes/cache/scratch/phase6-build-tooling-test2.apk

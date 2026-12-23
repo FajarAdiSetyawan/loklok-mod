@@ -1,0 +1,443 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-23T03:10:30Z",
+  "project": "compatibility-test",
+  "phase": "Phase 5",
+  "toolchain": {
+    "java": "25.0.4.1 2026-08-18",
+    "gradle": "9.6.0",
+    "androidGradlePlugin": "9.5.3",
+    "kotlin": "built-in Kotlin (AGP 9.5.3 / Gradle 9.6.0 embedded Kotlin 2.3.21)",
+    "compileSdk": 36,
+    "platform": "android-36",
+    "targetSdk": 35,
+    "minSdk": 23,
+    "buildTools": "36.0.0",
+    "ndk": "28.2.13676358",
+    "cmake": "3.22.1"
+  },
+  "dependencies": {
+    "mmkvLegacy": {
+      "coordinate": "com.tencent:mmkv-static:1.2.5",
+      "version": "1.2.5",
+      "releaseTag": "v1.2.5",
+      "releasePublishedAt": "2020-11-13T14:53:52Z",
+      "sourceRepository": "https://maven.aliyun.com/repository/jcenter (JCenter mirror; official JCenter now redirects to Maven Central 404 for versions <= 1.2.7)",
+      "aarSha256": "0dd5f429842c5d9ce63cd31aa07c46b1098b2c8f3a72d14b0226f6922b33a318",
+      "aarSha256Expected": "0dd5f429842c5d9ce63cd31aa07c46b1098b2c8f3a72d14b0226f6922b33a318",
+      "aarSha1SidecarVerified": "66328f4de13c978eeda75b13a66950e620c72620",
+      "artifactSha256Verified": true,
+      "arm64LibmmkvSha256": "279bb70adddc9ad5cc2861b3cd951052fccd300a2068f651ada898758dc0c9fc",
+      "matchesOriginalApkLibmmkvArm64": true,
+      "originalApkLibmmkvArm64Sha256": "279bb70adddc9ad5cc2861b3cd951052fccd300a2068f651ada898758dc0c9fc",
+      "abisInAar": [
+        "arm64-v8a",
+        "armeabi",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "authenticityNote": "arm64 libmmkv.so is byte-identical to original release.apk library (Build ID 1d4d460b8122bc59765ac014d2cea4a6342c6d14); AAR SHA-1 matches JCenter mirror sidecar."
+    },
+    "mmkvLatest": {
+      "coordinate": "com.tencent:mmkv:2.5.0",
+      "version": "2.5.0",
+      "releaseTag": "v2.5.0",
+      "releasePublishedAt": "2026-12-17T10:23:24Z",
+      "sourceRepository": "Maven Central (https://repo1.maven.org/maven2/com/tencent/mmkv/2.5.0/)",
+      "aarSha256": "75665155eacc7cbb2785c07c304b8d1d76156bba03639c82f04f93ba0491689d",
+      "aarSha256Expected": "75665155eacc7cbb2785c07c304b8d1d76156bba03639c82f04f93ba0491689d",
+      "artifactSha256Verified": true,
+      "abisInAar": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "architectureNote": "MMKV 2.5.0 supports 64-bit Android ABIs only (arm64-v8a, x86_64); no 32-bit libraries in AAR."
+    }
+  },
+  "signing": {
+    "identity": "dedicated compatibility-test development identity",
+    "certificateSha256": "e57c81d0a7aab08161016cd7435e37f6f911b7d941ade24a7751abd49069bed2",
+    "certificateDn": "CN=Compatibility Test Dev, O=Compatibility Test, C=ID",
+    "schemes": {
+      "v1": true,
+      "v2": true,
+      "v3": true,
+      "v4": false
+    },
+    "note": "Not the Loklok permanent production signing key; password stored only in macOS Keychain service loklok-compat-test-signing."
+  },
+  "artifacts": [
+    {
+      "file": "arm64-v8a/baseline.apk",
+      "variant": "A \u2014 Baseline",
+      "applicationId": "dev.compatibility.baseline",
+      "versionCode": 1,
+      "versionName": "1.0",
+      "minSdk": 23,
+      "targetSdk": 35,
+      "abiIndependent": true,
+      "abis": [],
+      "nativeLibraries": [],
+      "sizeBytes": 661691,
+      "sha256": "9945eaf229318a846827fafce4f8779d90a467a6b283693a9840cd1e8b0f6bc1",
+      "signing": {
+        "verified": true,
+        "v1": true,
+        "v2": true,
+        "v3": true,
+        "v3_1": false,
+        "v4": false,
+        "signerCount": 1,
+        "certificateSha256": "e57c81d0a7aab08161016cd7435e37f6f911b7d941ade24a7751abd49069bed2",
+        "certificateDn": "CN=Compatibility Test Dev, O=Compatibility Test, C=ID"
+      },
+      "dependency": null,
+      "verification": {
+        "packageIdMatch": true,
+        "sdkMatch": true,
+        "abiInventoryMatch": true,
+        "nativeLibraryInventoryMatch": true,
+        "signingVerified": true,
+        "signingSchemesV1V2V3": true,
+        "mmkvClassPresenceAsExpected": true
+      }
+    },
+    {
+      "file": "arm64-v8a/mmkv-1.2.5.apk",
+      "variant": "B \u2014 MMKV Legacy (1.2.5)",
+      "applicationId": "dev.compatibility.mmkvlegacy",
+      "versionCode": 1,
+      "versionName": "1.0-arm64",
+      "minSdk": 23,
+      "targetSdk": 35,
+      "abiIndependent": false,
+      "abis": [
+        "arm64-v8a"
+      ],
+      "nativeLibraries": [
+        {
+          "sha256": "279bb70adddc9ad5cc2861b3cd951052fccd300a2068f651ada898758dc0c9fc",
+          "sizeBytes": 544072,
+          "buildId": "1d4d460b8122bc59765ac014d2cea4a6342c6d14",
+          "loadAlignments": [
+            65536
+          ],
+          "minLoadAlignment": 65536,
+          "jniSymbolsPresent": [
+            "JNI_OnLoad"
+          ],
+          "path": "lib/arm64-v8a/libmmkv.so",
+          "matchesOfficialAarLibrary": true
+        }
+      ],
+      "sizeBytes": 1237806,
+      "sha256": "04b7001f6a19f17f3c7ca54fc264efc0d1f0bbc0181dd8a6cdac880c22644967",
+      "signing": {
+        "verified": true,
+        "v1": true,
+        "v2": true,
+        "v3": true,
+        "v3_1": false,
+        "v4": false,
+        "signerCount": 1,
+        "certificateSha256": "e57c81d0a7aab08161016cd7435e37f6f911b7d941ade24a7751abd49069bed2",
+        "certificateDn": "CN=Compatibility Test Dev, O=Compatibility Test, C=ID"
+      },
+      "dependency": "mmkv-static:1.2.5",
+      "verification": {
+        "packageIdMatch": true,
+        "sdkMatch": true,
+        "abiInventoryMatch": true,
+        "nativeLibraryInventoryMatch": true,
+        "signingVerified": true,
+        "signingSchemesV1V2V3": true,
+        "mmkvClassPresenceAsExpected": true
+      }
+    },
+    {
+      "file": "x86_64/mmkv-1.2.5.apk",
+      "variant": "B \u2014 MMKV Legacy (1.2.5)",
+      "applicationId": "dev.compatibility.mmkvlegacy",
+      "versionCode": 1,
+      "versionName": "1.0-x86_64",
+      "minSdk": 23,
+      "targetSdk": 35,
+      "abiIndependent": false,
+      "abis": [
+        "x86_64"
+      ],
+      "nativeLibraries": [
+        {
+          "sha256": "664ee669e48d7069631c509b408236ccf01675dbd1821fdb0ca563333f1577a1",
+          "sizeBytes": 585272,
+          "buildId": "70071df68185990c879586392caebb91a57371d8",
+          "loadAlignments": [
+            4096
+          ],
+          "minLoadAlignment": 4096,
+          "jniSymbolsPresent": [
+            "JNI_OnLoad"
+          ],
+          "path": "lib/x86_64/libmmkv.so",
+          "matchesOfficialAarLibrary": true
+        }
+      ],
+      "sizeBytes": 1279002,
+      "sha256": "743833b68731dd790708483bc464ec3129a55c03f93ff615049a1d173c388f3e",
+      "signing": {
+        "verified": true,
+        "v1": true,
+        "v2": true,
+        "v3": true,
+        "v3_1": false,
+        "v4": false,
+        "signerCount": 1,
+        "certificateSha256": "e57c81d0a7aab08161016cd7435e37f6f911b7d941ade24a7751abd49069bed2",
+        "certificateDn": "CN=Compatibility Test Dev, O=Compatibility Test, C=ID"
+      },
+      "dependency": "mmkv-static:1.2.5",
+      "verification": {
+        "packageIdMatch": true,
+        "sdkMatch": true,
+        "abiInventoryMatch": true,
+        "nativeLibraryInventoryMatch": true,
+        "signingVerified": true,
+        "signingSchemesV1V2V3": true,
+        "mmkvClassPresenceAsExpected": true
+      }
+    },
+    {
+      "file": "arm64-v8a/mmkv-latest.apk",
+      "variant": "C \u2014 MMKV Latest (2.5.0)",
+      "applicationId": "dev.compatibility.mmkvlCurrent",
+      "versionCode": 1,
+      "versionName": "1.0-arm64",
+      "minSdk": 23,
+      "targetSdk": 35,
+      "abiIndependent": false,
+      "abis": [
+        "arm64-v8a"
+      ],
+      "nativeLibraries": [
+        {
+          "sha256": "3c7d2a2676da6cc3683450f2d086b1aa02388a199c8052acde5226af45c036cd",
+          "sizeBytes": 1155504,
+          "buildId": "97b735538c4757abfcf1d0661fe8bccc0ff16872",
+          "loadAlignments": [
+            16384
+          ],
+          "minLoadAlignment": 16384,
+          "jniSymbolsPresent": [
+            "JNI_OnLoad"
+          ],
+          "path": "lib/arm64-v8a/libmmkv.so",
+          "matchesOfficialAarLibrary": true
+        }
+      ],
+      "sizeBytes": 1853091,
+      "sha256": "ff65c85f321e88916af4b6aa34eebc18afe3fa0781e48ef1d7c1486e9bdd99de",
+      "signing": {
+        "verified": true,
+        "v1": true,
+        "v2": true,
+        "v3": true,
+        "v3_1": false,
+        "v4": false,
+        "signerCount": 1,
+        "certificateSha256": "e57c81d0a7aab08161016cd7435e37f6f911b7d941ade24a7751abd49069bed2",
+        "certificateDn": "CN=Compatibility Test Dev, O=Compatibility Test, C=ID"
+      },
+      "dependency": "mmkv:2.5.0",
+      "verification": {
+        "packageIdMatch": true,
+        "sdkMatch": true,
+        "abiInventoryMatch": true,
+        "nativeLibraryInventoryMatch": true,
+        "signingVerified": true,
+        "signingSchemesV1V2V3": true,
+        "mmkvClassPresenceAsExpected": true
+      }
+    },
+    {
+      "file": "x86_64/mmkv-latest.apk",
+      "variant": "C \u2014 MMKV Latest (2.5.0)",
+      "applicationId": "dev.compatibility.mmkvlCurrent",
+      "versionCode": 1,
+      "versionName": "1.0-x86_64",
+      "minSdk": 23,
+      "targetSdk": 35,
+      "abiIndependent": false,
+      "abis": [
+        "x86_64"
+      ],
+      "nativeLibraries": [
+        {
+          "sha256": "8da46634aace5e76f2ee5f9d170f155b8e5a4a72cd92b57246a7cd6eba7a6ce5",
+          "sizeBytes": 1138984,
+          "buildId": "bf8012bf404cde192ae4724d4b880be15f6a4fbd",
+          "loadAlignments": [
+            16384
+          ],
+          "minLoadAlignment": 16384,
+          "jniSymbolsPresent": [
+            "JNI_OnLoad"
+          ],
+          "path": "lib/x86_64/libmmkv.so",
+          "matchesOfficialAarLibrary": true
+        }
+      ],
+      "sizeBytes": 1836560,
+      "sha256": "e994f064c24ba7a466d85e4c08fdc87c213fc2dc44f3e8851d6c931614ed223b",
+      "signing": {
+        "verified": true,
+        "v1": true,
+        "v2": true,
+        "v3": true,
+        "v3_1": false,
+        "v4": false,
+        "signerCount": 1,
+        "certificateSha256": "e57c81d0a7aab08161016cd7435e37f6f911b7d941ade24a7751abd49069bed2",
+        "certificateDn": "CN=Compatibility Test Dev, O=Compatibility Test, C=ID"
+      },
+      "dependency": "mmkv:2.5.0",
+      "verification": {
+        "packageIdMatch": true,
+        "sdkMatch": true,
+        "abiInventoryMatch": true,
+        "nativeLibraryInventoryMatch": true,
+        "signingVerified": true,
+        "signingSchemesV1V2V3": true,
+        "mmkvClassPresenceAsExpected": true
+      }
+    },
+    {
+      "file": "arm64-v8a/native-logging.apk",
+      "variant": "D \u2014 Native Logging",
+      "applicationId": "dev.compatibility.nativelogging",
+      "versionCode": 1,
+      "versionName": "1.0-arm64",
+      "minSdk": 23,
+      "targetSdk": 35,
+      "abiIndependent": false,
+      "abis": [
+        "arm64-v8a"
+      ],
+      "nativeLibraries": [
+        {
+          "sha256": "50b89f42f558864b995aa4aa410a16c7b56c1f21ed39e54ca148fd5cd035d751",
+          "sizeBytes": 5200,
+          "buildId": "0a28e24fd10085175978360b54334736f25604cb",
+          "loadAlignments": [
+            16384
+          ],
+          "minLoadAlignment": 16384,
+          "jniSymbolsPresent": [
+            "JNI_OnLoad",
+            "Java_dev_compatibility_nativelogging_NativeBridge_probe"
+          ],
+          "path": "lib/arm64-v8a/libnativelogging.so"
+        }
+      ],
+      "sizeBytes": 682563,
+      "sha256": "622ef492977f9f96bac5c89e7c1a9367acb57b80ae1168fe2392aeb49fac147d",
+      "signing": {
+        "verified": true,
+        "v1": true,
+        "v2": true,
+        "v3": true,
+        "v3_1": false,
+        "v4": false,
+        "signerCount": 1,
+        "certificateSha256": "e57c81d0a7aab08161016cd7435e37f6f911b7d941ade24a7751abd49069bed2",
+        "certificateDn": "CN=Compatibility Test Dev, O=Compatibility Test, C=ID"
+      },
+      "dependency": null,
+      "verification": {
+        "packageIdMatch": true,
+        "sdkMatch": true,
+        "abiInventoryMatch": true,
+        "nativeLibraryInventoryMatch": true,
+        "signingVerified": true,
+        "signingSchemesV1V2V3": true,
+        "mmkvClassPresenceAsExpected": true
+      }
+    },
+    {
+      "file": "x86_64/native-logging.apk",
+      "variant": "D \u2014 Native Logging",
+      "applicationId": "dev.compatibility.nativelogging",
+      "versionCode": 1,
+      "versionName": "1.0-x86_64",
+      "minSdk": 23,
+      "targetSdk": 35,
+      "abiIndependent": false,
+      "abis": [
+        "x86_64"
+      ],
+      "nativeLibraries": [
+        {
+          "sha256": "17cea1b5a0bf438770544023714c1c8adfd5b6a6ccd17a83535f0d91335464c4",
+          "sizeBytes": 5184,
+          "buildId": "ce81e8c8178215a75293aa115c64153cc8b8742f",
+          "loadAlignments": [
+            16384
+          ],
+          "minLoadAlignment": 16384,
+          "jniSymbolsPresent": [
+            "JNI_OnLoad",
+            "Java_dev_compatibility_nativelogging_NativeBridge_probe"
+          ],
+          "path": "lib/x86_64/libnativelogging.so"
+        }
+      ],
+      "sizeBytes": 682542,
+      "sha256": "e7b08b343531d841387cb0c351ad7099ede4216806e6abc36b9b2ae4999499c2",
+      "signing": {
+        "verified": true,
+        "v1": true,
+        "v2": true,
+        "v3": true,
+        "v3_1": false,
+        "v4": false,
+        "signerCount": 1,
+        "certificateSha256": "e57c81d0a7aab08161016cd7435e37f6f911b7d941ade24a7751abd49069bed2",
+        "certificateDn": "CN=Compatibility Test Dev, O=Compatibility Test, C=ID"
+      },
+      "dependency": null,
+      "verification": {
+        "packageIdMatch": true,
+        "sdkMatch": true,
+        "abiInventoryMatch": true,
+        "nativeLibraryInventoryMatch": true,
+        "signingVerified": true,
+        "signingSchemesV1V2V3": true,
+        "mmkvClassPresenceAsExpected": true
+      }
+    }
+  ],
+  "unitTests": {
+    "executed": true,
+    "tests": 3,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "staticAnalysis": {
+    "executed": true,
+    "errors": 0,
+    "warnings": 47,
+    "notes": 0,
+    "reports": [
+      "baseline/build/reports/lint-results-debug.sarif",
+      "core/build/reports/lint-results-debug.sarif",
+      "mmkvLatest/build/reports/lint-results-arm64Debug.sarif",
+      "mmkvlegacy/build/reports/lint-results-arm64Debug.sarif",
+      "nativelogging/build/reports/lint-results-arm64Debug.sarif"
+    ]
+  },
+  "runtimeTesting": {
+    "status": "not_executed",
+    "note": "Phase 5 build/static verification only; physical/LambdaTest/Windows runtime testing requires an authorized external environment."
+  }
+}

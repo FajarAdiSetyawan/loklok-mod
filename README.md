@@ -25,9 +25,13 @@ Both were re-downloaded from the release and hash-checked after upload.
 | Problem | Status | Mechanism |
 |---|---|---|
 | dpmods secret-key gate ("GET KEY" overlay) | **removed** | equal-length dex string rename `Lcom/dpmods/dpdialog;` → `Lcom/dpmods/dpdxalog;` |
-| "Modded by …" toast at startup | **removed** | equal-length rename `makeText` → `makeTexT` inside `libprotect.so`'s reflection string pool |
+| "Modded by …" toast at startup | **removed** (arm64 hardware-verified; both ABIs in fresh builds) | equal-length rename `makeText` → `makeTexT` inside `libprotect.so`'s reflection string pool |
 | Repacking a deliberately malformed APK | **solved** | tolerant central-directory re-copy (`scripts/rawcopy.py`), preserves original compressed bytes |
 | App's own 1080P "VIP benefit" dialog | **not patchable client-side** | server-side authorization; see [docs/DEAD-ENDS.md](docs/DEAD-ENDS.md) |
+
+Note (2026-12-22): the published `87100e…` asset patches the toast in the arm64 library
+only; the current repo build patches both `arm64-v8a` and `armeabi-v7a`. The 32-bit patch
+is static-verified and emulator-verified (arm64 path), not yet tested on 32-bit hardware.
 
 ## Quickstart
 
@@ -36,22 +40,26 @@ Both were re-downloaded from the release and hash-checked after upload.
 ./scripts/build.sh release.apk out/patched.apk
 ```
 
-Runs in ~3 s and prints the resulting SHA-256. The signing key is **not tracked**; on first
-run the script generates a throwaway one at `work/build/module.keystore` (alias `pk`,
-password `premiumkill`) and reuses it after that. **Back that file up.** Android only
-accepts in-place updates from an APK signed with the same key, so losing it means an
-uninstall/reinstall.
+Runs in ~3 s and prints the resulting SHA-256. The script auto-detects the Android Studio
+JBR and the newest installed Android SDK build-tools. The permanent signing key lives
+outside git at `~/Library/Application Support/LoklokMod/signing/module.keystore` (alias
+`pk`); its password is stored in the macOS Keychain item `loklok-mod-signing` /
+`module.keystore`, never in the repo or docs. **Back both the keystore and the password up**
+— Android only accepts in-place updates from an APK signed with the same key. The original
+published signing key is permanently unavailable, so a build signed with the new permanent
+key cannot update the published `87100e…` install in place; it requires uninstall/reinstall.
 
-Pipeline, step by step:
+Pipeline (the script runs these steps; `build.sh` handles JDK/build-tools auto-detection,
+keystore path, and the Keychain password):
 
 ```bash
 python3 scripts/apply_patches.py release.apk build/patch     # -> payloads + replace.json
 python3 scripts/rawcopy.py      release.apk build/clean.apk build/patch/replace.json
-~/Library/Android/sdk/build-tools/35.0.0/zipalign -p -f 4 build/clean.apk build/aligned.apk
-~/Library/Android/sdk/build-tools/35.0.0/apksigner sign --ks work/build/module.keystore \
-    --ks-key-alias pk --ks-pass pass:premiumkill --key-pass pass:premiumkill \
-    --out build/final.apk build/aligned.apk
+# then zipalign -p -f 4, then apksigner sign using the permanent keystore
 ```
+
+Never pass a signing password inline; use the Keychain-backed `scripts/build.sh` (or an
+explicit `KEYSTORE_PASS` environment variable for a throwaway keystore only).
 
 The whole pipeline is deterministic for a given keystore: the same `release.apk` rebuilds
 to the same SHA-256 every time.
@@ -71,6 +79,10 @@ docs/
   FINDINGS.md          how the packer/mod work and why the patches are safe
   DEAD-ENDS.md         refuted approaches with the evidence that killed them
   ENVIRONMENT.md       tool versions, device, USB flakiness, recovery steps
+  SESSION_HANDOFF.md   latest session handoff and next action
+  DECISIONS.md         architecture/operational decisions
+  CHANGELOG.md         change history
+  TOOLS_AND_SKILLS.md  Hermes skills/plugins/MCP assessment
 ```
 
 `release.apk` must be present locally to rebuild; fetch it from the release above.

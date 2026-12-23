@@ -1,0 +1,5 @@
+# ninja log v5
+0	76	1797995181629605283	CMakeFiles/nativelogging.dir/nativelogging.cpp.o	da8a84d7ddefbd1e
+76	115	1797995181665994124	/Users/fajaradisetyawan/Documents/Github/Mod/loklok-mod/compatibility-test/nativelogging/build/intermediates/cxx/RelWithDebInfo/2r2h4g5a/obj/arm64-v8a/libnativelogging.so	99baf7636c7d467e
+1	312	1797995350268679020	CMakeFiles/nativelogging.dir/nativelogging.cpp.o	da8a84d7ddefbd1e
+312	482	1797995350438854359	/Users/fajaradisetyawan/Documents/Github/Mod/loklok-mod/compatibility-test/nativelogging/build/intermediates/cxx/RelWithDebInfo/2r2h4g5a/obj/arm64-v8a/libnativelogging.so	99baf7636c7d467e

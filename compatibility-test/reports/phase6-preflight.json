@@ -1,0 +1,2726 @@
+{
+  "schemaVersion": 1,
+  "tool": "scripts/compat_preflight.py",
+  "generatedAtUtc": "2026-12-23T03:53:32Z",
+  "toolchain": {
+    "javaHome": "/Applications/Android Studio.app/Contents/jbr/Contents/Home",
+    "javaVersion": "openjdk version \"25.0.4.1\" 2026-08-18",
+    "androidHome": "/Users/fajaradisetyawan/Library/Android/sdk",
+    "buildTools": "36.0.0",
+    "sdkPlatforms": [
+      "android-31",
+      "android-33",
+      "android-34",
+      "android-35",
+      "android-36",
+      "android-37.0"
+    ],
+    "ndkVersion": "28.2.13676358",
+    "ndkBin": "/Users/fajaradisetyawan/Library/Android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/darwin-x86_64/bin",
+    "cmakeVersion": "3.22.1",
+    "adb": "/Users/fajaradisetyawan/Library/Android/sdk/platform-tools/adb",
+    "adbVersion": "Android Debug Bridge version 1.0.41",
+    "python": "3.9.6",
+    "tools": {
+      "aapt2": {
+        "path": "/Users/fajaradisetyawan/Library/Android/sdk/build-tools/36.0.0/aapt2",
+        "available": true
+      },
+      "apksigner": {
+        "path": "/Users/fajaradisetyawan/Library/Android/sdk/build-tools/36.0.0/apksigner",
+        "available": true
+      },
+      "zipalign": {
+        "path": "/Users/fajaradisetyawan/Library/Android/sdk/build-tools/36.0.0/zipalign",
+        "available": true
+      },
+      "llvm-readelf": {
+        "path": "/Users/fajaradisetyawan/Library/Android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-readelf",
+        "available": true
+      },
+      "llvm-nm": {
+        "path": "/Users/fajaradisetyawan/Library/Android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-nm",
+        "available": true
+      },
+      "apkanalyzer": {
+        "path": "/Users/fajaradisetyawan/Library/Android/sdk/cmdline-tools/latest/bin/apkanalyzer",
+        "available": true
+      },
+      "jadx": {
+        "path": null,
+        "available": false
+      },
+      "apktool": {
+        "path": null,
+        "available": false
+      },
+      "ghidra": {
+        "path": null,
+        "available": false
+      },
+      "frida": {
+        "path": null,
+        "available": false
+      },
+      "frida-ps": {
+        "path": null,
+        "available": false
+      },
+      "ripgrep": {
+        "path": "/Applications/Hermes Agent.app/Contents/Resources/agent-payload/tools/ripgrep-15.2.0-darwin-arm64/rg",
+        "available": true
+      }
+    }
+  },
+  "apks": [
+    {
+      "path": "release.apk",
+      "sizeBytes": 82002850,
+      "sha256": "bd1af7f0b9731369cf9256918ee90b0acb3c0a31fa5969f75a77e89801f6547f",
+      "badging": {
+        "applicationId": "com.woden.celestis",
+        "versionCode": 3230,
+        "versionName": "3.27.1",
+        "minSdk": 23,
+        "targetSdk": 35,
+        "launchableActivity": "com.woden.celestis.module_home.HomeActivityNew",
+        "abis": [
+          "arm64-v8a",
+          "armeabi-v7a"
+        ]
+      },
+      "abiProfile": {
+        "profile": "NATIVE_LIBS",
+        "hasArm64": true,
+        "hasArm32": true,
+        "hasX8664": false,
+        "hasX86": false
+      },
+      "nativeLibraries": [
+        {
+          "path": "lib/arm64-v8a/libBugly_Native.so",
+          "abi": "arm64-v8a",
+          "size": 195200,
+          "sha256": "119ee21151537ae6a173882fdb4e21491a27f220a4250fe4a4fa84fdea616178",
+          "buildId": "b9c637d9e30c4ad0f33ec781b10389b2453ce17f",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 65536,
+            "loadAligns": [
+              65536
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/arm64-v8a/libC++_Shared.so",
+          "abi": "arm64-v8a",
+          "size": 21288,
+          "sha256": "74fbc743bbb19e077fe8003d8bfdd1a7fdb29d2e93b937de4e733caaac313eda",
+          "buildId": "c813d0df8c5126f922cba531e40ddda4772342e3",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": false,
+            "minLoadAlign": 4096,
+            "loadAligns": [
+              4096
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libadt_ops.so",
+          "abi": "arm64-v8a",
+          "size": 156976,
+          "sha256": "492ce7701e0c51a40d8328de8084d0f83207cc8b87db57cd6436498ad739ba32",
+          "buildId": null,
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": true
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libapminsighta.so",
+          "abi": "arm64-v8a",
+          "size": 102256,
+          "sha256": "b1a70dabf68e95e1910bb080dbe1c78ae628a0bf7332f7ba41db23d9bbe282c0",
+          "buildId": "9adfb22ec3956c5c77d16f07c70bdaf72422c907",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/arm64-v8a/libapminsightb.so",
+          "abi": "arm64-v8a",
+          "size": 124352,
+          "sha256": "c36885b7189dc5173627ff9afb5a49cb94420b9b98341536b4476b792babab61",
+          "buildId": "719fd291ba13bd2b5b4bc3fa8d328e2144ed1bc9",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libapplovin-native-crash-reporter.so",
+          "abi": "arm64-v8a",
+          "size": 860200,
+          "sha256": "ecf2a7327be482870f4c791392a50cecfeaabb2c76a7224898e9713a18c4c36a",
+          "buildId": "e2f66954998479c0ab5892ff8cc003d70304d5ce",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libbarhopper_v3.so",
+          "abi": "arm64-v8a",
+          "size": 4946720,
+          "sha256": "ec09597e9eb3aee0eb55ae3366da0d4ba416f5aa35a1af0b3811f50ff46743a1",
+          "buildId": "31faf13054616563bd553d8d71a935bb",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": true
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libbuffer_pgl.so",
+          "abi": "arm64-v8a",
+          "size": 9000,
+          "sha256": "d416381c202993e4a03fd6ae0c5b407f1531f61fc45f518ad5b7f4620d5a2133",
+          "buildId": "197328c3ea598c2ec416d0424a6cb9a542d4ee21",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libcipherdb.so",
+          "abi": "arm64-v8a",
+          "size": 3542840,
+          "sha256": "9328ca6c85f0f0dd962545b2fbf30a9a14adeaf9339300e96acb59467df6f97d",
+          "buildId": "73e26027d76d78501c3a3d10f796bdd3da9877a7",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 65536,
+            "loadAligns": [
+              65536
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libconscrypt_jni.so",
+          "abi": "arm64-v8a",
+          "size": 2128224,
+          "sha256": "75dd53f950bf5b9cb87914be99515ea91b2daddf25e1abc5d6207ecf21062a80",
+          "buildId": "bc51ba36ca77b016f691003d9b00d988efda50a2",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 65536,
+            "loadAligns": [
+              65536
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/arm64-v8a/libfile_lock_pgl.so",
+          "abi": "arm64-v8a",
+          "size": 6312,
+          "sha256": "d14096b150b4b2f21263fdb4f1c61eea3fcd76804c776de2395b13dfbe1d8ca0",
+          "buildId": "d110cb6f3edbb540992a7a4e54f02565ad48acba",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libfine.so",
+          "abi": "arm64-v8a",
+          "size": 76520,
+          "sha256": "fa6a3f52f933d5788feccaf36dae2980392ff78861ad567d67a298be778b10e0",
+          "buildId": "658f3f706c12a147ca0656ef6f3840f22a588891",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": false,
+            "minLoadAlign": 4096,
+            "loadAligns": [
+              4096
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/arm64-v8a/libhyphenate.so",
+          "abi": "arm64-v8a",
+          "size": 8653480,
+          "sha256": "e7324d1fe9f013c1a87cd4e9a2d4855f648ec5daa287447317e47af87e3c8521",
+          "buildId": "9e50cf4f4458531fbf1540d0557cee8d56f961d2",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 65536,
+            "loadAligns": [
+              65536
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/arm64-v8a/libimage_processing_util_jni.so",
+          "abi": "arm64-v8a",
+          "size": 29008,
+          "sha256": "3e0071afcdc7e321f839e196d266014182f18d0988e4455acc9857a085b2184e",
+          "buildId": "e667d7f16c83b70a2cec5d8de25bd854a1a2ba53",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libmmkv.so",
+          "abi": "arm64-v8a",
+          "size": 544072,
+          "sha256": "279bb70adddc9ad5cc2861b3cd951052fccd300a2068f651ada898758dc0c9fc",
+          "buildId": "1d4d460b8122bc59765ac014d2cea4a6342c6d14",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 65536,
+            "loadAligns": [
+              65536
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": true
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/arm64-v8a/libmod.so",
+          "abi": "arm64-v8a",
+          "size": 268672,
+          "sha256": "555d28c7c65f8bb26974adab27d4d9e31c01cd674f6e10478fcc77a1727f73e9",
+          "buildId": "9db399d570190687f8804bb17becc5ab1c5ec308",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": true
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libnms.so",
+          "abi": "arm64-v8a",
+          "size": 296712,
+          "sha256": "1db1d9bcf347d38bd7b0fd7a2542d18b2069151f936bf115ff0728e5738a08c9",
+          "buildId": "1e13b556eadee3c697d3e939d191734c416a0c88",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": true
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/arm64-v8a/libpglarmor.so",
+          "abi": "arm64-v8a",
+          "size": 68600,
+          "sha256": "c590266c06f99a194ff209b9c32036191903f0cbe3421919df540851b3bb958c",
+          "buildId": "c538f68176a9d10dd6cb6d708deda226e2569860",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libprotect.so",
+          "abi": "arm64-v8a",
+          "size": 615272,
+          "sha256": "91ce73661d8f9556531ff66888fdba74e642d3b4b6daf00c52a77e3902d39b66",
+          "buildId": "29431a8cb6e718daa0926c1b2f0db0b6ad211bf2",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": true
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/arm64-v8a/libsigner.so",
+          "abi": "arm64-v8a",
+          "size": 945120,
+          "sha256": "210fcbc181f93bfe444e10af13928424d27be2a3473837488c5a8064d233ab04",
+          "buildId": "6bc1cbb6f8f0c4dbb3f091dfb7dd9a1b595d3c3e",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": true
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libsls_producer.so",
+          "abi": "arm64-v8a",
+          "size": 174016,
+          "sha256": "d93c441303bba0f65dfb55680a009729c2aa4cfaebb651e491919d51fa8ddd0b",
+          "buildId": "95a660623e9df4d66a43590e546bc28bce2161b3",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 65536,
+            "loadAligns": [
+              65536
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/arm64-v8a/libsurface_util_jni.so",
+          "abi": "arm64-v8a",
+          "size": 4832,
+          "sha256": "ee3f0d56f81cc0a301db32dc4fd51274c3216733b4c40172768e38bc5049a265",
+          "buildId": "964a1cbe387c160f0a6286713d31d752e35c6801",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libtt_ugen_layout.so",
+          "abi": "arm64-v8a",
+          "size": 440672,
+          "sha256": "6356784adf27dac5d18cd14a052d4ab9c161fb74eb4df3d4107d00f2549edeb2",
+          "buildId": "0b79305d4f4aecc6960a8cd57aeca75b4e80efbf",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/arm64-v8a/libyyeva.so",
+          "abi": "arm64-v8a",
+          "size": 496784,
+          "sha256": "4257ea628a02cc785958df59c8c420fb956a5267ee20fc5e6a5c9dd1a1bb376e",
+          "buildId": "02d19c496d4c66bc89ca0dfcabe2aca5613195b6",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libBugly_Native.so",
+          "abi": "armeabi-v7a",
+          "size": 182320,
+          "sha256": "4371a120224530de6b0522f82e4fab656f43fa0377c168d6ca81b9aacdcb4bd3",
+          "buildId": "6d6208d619e458a40d44ffd6b1014f776acf50be",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": false,
+            "minLoadAlign": 4096,
+            "loadAligns": [
+              4096
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/armeabi-v7a/libC++_Shared.so",
+          "abi": "armeabi-v7a",
+          "size": 19988,
+          "sha256": "fbf6948aa860f2c40492c55ceb15ceaedd9eb0245ec7d0d8d04d7d6e224c519e",
+          "buildId": "efeb10a9442c1089ee8bbcf4347a564a1e5b9fd0",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": false,
+            "minLoadAlign": 4096,
+            "loadAligns": [
+              4096
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libapminsighta.so",
+          "abi": "armeabi-v7a",
+          "size": 85512,
+          "sha256": "bb08cd264170375bb94ac11ec08fb3c161b4ee72a376cf05aceb7c0f0a13db08",
+          "buildId": "cbdeabfc2ff11bfbcecb53f19e4268d8dacd974c",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/armeabi-v7a/libapminsightb.so",
+          "abi": "armeabi-v7a",
+          "size": 100368,
+          "sha256": "ffae9546e59fc4e136dc9cfd54451a131c7e523454fba45e36299d4e3f60b0a5",
+          "buildId": "e31c73692abd400e5bf37d13825c51f36902b79b",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libapplovin-native-crash-reporter.so",
+          "abi": "armeabi-v7a",
+          "size": 500664,
+          "sha256": "26814da52e1ed103b7adba975f5214b8f5fea21209efcd8dea1d0bb41e343d7c",
+          "buildId": "b54a18d765cb32aafd367ad77411c320d0280c8c",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libbarhopper_v3.so",
+          "abi": "armeabi-v7a",
+          "size": 3244440,
+          "sha256": "b3c162c69e4906b816227ae116bfd8b9ff19cfdd58a3de0c9a9b110e030063e9",
+          "buildId": "2f828d569993ab52e65a7c056d4bb095",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": false,
+            "minLoadAlign": 4096,
+            "loadAligns": [
+              4096
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_FILLS_REMAINING_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libbuffer.so",
+          "abi": "armeabi-v7a",
+          "size": 18000,
+          "sha256": "4bd13a739e569f27ee39788f5d3427c8d8663c614afd590f2322f500a3d737e4",
+          "buildId": "196dc8d664a42fa31ca4fb7fa6b3881280fb88aa",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": true
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libcipherdb.so",
+          "abi": "armeabi-v7a",
+          "size": 2655388,
+          "sha256": "5dba6bd25f6f5e790c9b087580a59e43328fa2439f90248ff5b25618d73e9c79",
+          "buildId": "8d21a835ead38037acf104e6e8c4e667967ae1fd",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": false,
+            "minLoadAlign": 4096,
+            "loadAligns": [
+              4096
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libconscrypt_jni.so",
+          "abi": "armeabi-v7a",
+          "size": 1275900,
+          "sha256": "5ba6e9cc89d38f304a75ae3e9a4f118e0b5a07fe32cd5b4288a41407f599fe42",
+          "buildId": "fb9f5fc5afce1c36b79489a3c2e9a86a27140e25",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": false,
+            "minLoadAlign": 4096,
+            "loadAligns": [
+              4096
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/armeabi-v7a/libfile_lock.so",
+          "abi": "armeabi-v7a",
+          "size": 18000,
+          "sha256": "e87b771137daa62ae1277d0a9e195806f906d5d6f2cbd9fa557d9ef532c0a9ea",
+          "buildId": "fc045269b14182b2cf117f74e78bb130f1c92ebf",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": true
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libfine.so",
+          "abi": "armeabi-v7a",
+          "size": 60100,
+          "sha256": "f27c0baec583ee4da90fffe523dfbfbdcbef8e2c101ab6d320dc0e04ce86f232",
+          "buildId": "a192e3aad2f47e10668261226449630774628a86",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": false,
+            "minLoadAlign": 4096,
+            "loadAligns": [
+              4096
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/armeabi-v7a/libhyphenate.so",
+          "abi": "armeabi-v7a",
+          "size": 6256544,
+          "sha256": "2c4b06adfbf059049719e14654bebd975a8a23f32cf8a95b7609a881f5c8e3d1",
+          "buildId": "252ba0d1285cdd9b7f938a1d25152497991135bf",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": false,
+            "minLoadAlign": 4096,
+            "loadAligns": [
+              4096
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/armeabi-v7a/libimage_processing_util_jni.so",
+          "abi": "armeabi-v7a",
+          "size": 20380,
+          "sha256": "e48e356bbe1902ae9a66178a4a0141c993b82ee9f70dde52ad83e4af3eca984f",
+          "buildId": "12e91d3874791a1d92920ec94bc2690acebe48aa",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libmmkv.so",
+          "abi": "armeabi-v7a",
+          "size": 325828,
+          "sha256": "200f43b21b19d2277c38d603c47c927146a31b29d9e0b1d80a4b7e92fa0e2426",
+          "buildId": "9866df1a8cdc5ba94893f14b49353d7142953843",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": false,
+            "minLoadAlign": 4096,
+            "loadAligns": [
+              4096
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/armeabi-v7a/libmod.so",
+          "abi": "armeabi-v7a",
+          "size": 143772,
+          "sha256": "35a37c36f750fe9c7b2c758dbb801abce283b845bc0a07dd056f56e78b532214",
+          "buildId": "4886b6edbb4b30462cd59a422512c16a47f0e850",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": true
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libnms.so",
+          "abi": "armeabi-v7a",
+          "size": 190216,
+          "sha256": "fccc009063c194ce39013d70c542768b3e2d305c238dd24a4e3e13e242265083",
+          "buildId": "5e133b90b02da1f0cf892011c855a4e81e971cf7",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/armeabi-v7a/libpglarmor.so",
+          "abi": "armeabi-v7a",
+          "size": 45660,
+          "sha256": "04c31417df45ba69257ef0c7e25e8609ba838139dcafb7f62d10a505363def3f",
+          "buildId": "d0309e0c667030eab1d179e893f25b27f1ac986f",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libprotect.so",
+          "abi": "armeabi-v7a",
+          "size": 487152,
+          "sha256": "5b08f2c55903fc8edbe3758f4641495b7da0ccebd403d8cb939b161c58172f78",
+          "buildId": "6d77b2a57ca6e534afe2f1b42dacb5b4c0e6a361",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": true
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/armeabi-v7a/libsigner.so",
+          "abi": "armeabi-v7a",
+          "size": 896300,
+          "sha256": "8b22bfeeeab007a63a8f9fae0766397acb58a7f89b04e8ac53c83cf9fdcd6902",
+          "buildId": "eb38a2f6cf439e45f23757e92d932a2566068d56",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libsls_producer.so",
+          "abi": "armeabi-v7a",
+          "size": 116320,
+          "sha256": "766711b1e4a231c2068686cf8cf888a9531710fe1f7842027d745ce9ad0502ae",
+          "buildId": "111457f32ba52c8ed2748ed344609524ecd650dc",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": false,
+            "minLoadAlign": 4096,
+            "loadAligns": [
+              4096
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/armeabi-v7a/libsurface_util_jni.so",
+          "abi": "armeabi-v7a",
+          "size": 3440,
+          "sha256": "f110d6a305fef5be5664d58cfb054366b002bc516066b4ec880c38a68428756f",
+          "buildId": "9c4bf428125edd1dc6796d75abaa3aede32de4b5",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libtobEmbedPagEncrypt.so",
+          "abi": "armeabi-v7a",
+          "size": 5792,
+          "sha256": "b444cdeccdb38328c1b843ae52330b0ea1bd4346e47a94624f844efc6a4a0364",
+          "buildId": "b0bc4d16a048e479e8386834a0ec907e43ebeb62",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libtt_ugen_layout.so",
+          "abi": "armeabi-v7a",
+          "size": 222336,
+          "sha256": "d7e81e3aae88833ab598507fabefe384c72d4d830965f41648f40a692bd1568b",
+          "buildId": "a30bcdce162afd9c708b6ae309d86763c5a8fdcc",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/armeabi-v7a/libyyeva.so",
+          "abi": "armeabi-v7a",
+          "size": 305248,
+          "sha256": "eb07dceee6f9aa8dcebed8396270f0dec3e7443b8ab3cd923a7adc62af714760",
+          "buildId": "6e9a30618410dc3e1f96e4cf57ab4c753faf7964",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        }
+      ],
+      "nativeSummary": {
+        "nativeLibraryCount": 48,
+        "abis": [
+          "arm64-v8a",
+          "armeabi-v7a"
+        ],
+        "compatible16KB": false,
+        "incompatible16KB": [
+          "lib/arm64-v8a/libBugly_Native.so",
+          "lib/arm64-v8a/libC++_Shared.so",
+          "lib/arm64-v8a/libapminsighta.so",
+          "lib/arm64-v8a/libapminsightb.so",
+          "lib/arm64-v8a/libapplovin-native-crash-reporter.so",
+          "lib/arm64-v8a/libbuffer_pgl.so",
+          "lib/arm64-v8a/libcipherdb.so",
+          "lib/arm64-v8a/libconscrypt_jni.so",
+          "lib/arm64-v8a/libfile_lock_pgl.so",
+          "lib/arm64-v8a/libfine.so",
+          "lib/arm64-v8a/libhyphenate.so",
+          "lib/arm64-v8a/libimage_processing_util_jni.so",
+          "lib/arm64-v8a/libpglarmor.so",
+          "lib/arm64-v8a/libsls_producer.so",
+          "lib/arm64-v8a/libsurface_util_jni.so",
+          "lib/arm64-v8a/libtt_ugen_layout.so",
+          "lib/arm64-v8a/libyyeva.so"
+        ],
+        "packerAssetPayloads": [
+          "assets/ijm_lib/arm64-v8a/libexec.so",
+          "assets/ijm_lib/arm64-v8a/libexecmain.so",
+          "assets/ijm_lib/armeabi/libexec.so",
+          "assets/ijm_lib/armeabi/libexecmain.so",
+          "assets/ijm_lib/x86/libexec.so",
+          "assets/ijm_lib/x86/libexecmain.so",
+          "assets/ijm_lib/x86_64/libexec.so",
+          "assets/ijm_lib/x86_64/libexecmain.so"
+        ]
+      },
+      "zipAlignment": {
+        "verified16KB": true,
+        "exitCode": 0
+      },
+      "signing": {
+        "verified": false,
+        "schemes": {
+          "v1": false,
+          "v2": false,
+          "v3": false,
+          "v3_1": false,
+          "v4": false
+        },
+        "signerCount": 0,
+        "certificateSha256": null,
+        "certificateDn": null,
+        "error": "WARNING: A restricted method in java.lang.System has been called\nWARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/Users/fajaradisetyawan/Library/Android/sdk/build-tools/36.0.0/lib/apksigner.jar)\nWARNING: Use --enable-native-access="
+      },
+      "compatibility": {
+        "x86_64Host": {
+          "status": "X86_64_REQUIRES_ARM_TRANSLATION",
+          "risk": "HIGH_KNOWN_RISK",
+          "note": "ARM-only native libraries on x86_64 runtime require ARM translation; Phase 4 Berberis UndefinedInsnThunk/SIGILL risk. Verify with device/emulator logs; x86_64 diagnostic PASS does not prove ARM translation works."
+        },
+        "arm64Device": "requires device profile"
+      },
+      "issues": [
+        "SIGNING_VERIFICATION_FAILED",
+        "16KB_ELF_NONCOMPLIANT:17"
+      ]
+    },
+    {
+      "path": "work/verify/patched-permanent.apk",
+      "sizeBytes": 142916404,
+      "sha256": "3cbd8370d023e90a8d662924a300de6e6518f3e8b7b6f361597401048487b4e0",
+      "badging": {
+        "applicationId": "com.woden.celestis",
+        "versionCode": 3230,
+        "versionName": "3.27.1",
+        "minSdk": 23,
+        "targetSdk": 35,
+        "launchableActivity": "com.woden.celestis.module_home.HomeActivityNew",
+        "abis": [
+          "arm64-v8a",
+          "armeabi-v7a"
+        ]
+      },
+      "abiProfile": {
+        "profile": "NATIVE_LIBS",
+        "hasArm64": true,
+        "hasArm32": true,
+        "hasX8664": false,
+        "hasX86": false
+      },
+      "nativeLibraries": [
+        {
+          "path": "lib/arm64-v8a/libBugly_Native.so",
+          "abi": "arm64-v8a",
+          "size": 195200,
+          "sha256": "119ee21151537ae6a173882fdb4e21491a27f220a4250fe4a4fa84fdea616178",
+          "buildId": "b9c637d9e30c4ad0f33ec781b10389b2453ce17f",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 65536,
+            "loadAligns": [
+              65536
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/arm64-v8a/libC++_Shared.so",
+          "abi": "arm64-v8a",
+          "size": 21288,
+          "sha256": "74fbc743bbb19e077fe8003d8bfdd1a7fdb29d2e93b937de4e733caaac313eda",
+          "buildId": "c813d0df8c5126f922cba531e40ddda4772342e3",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": false,
+            "minLoadAlign": 4096,
+            "loadAligns": [
+              4096
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libadt_ops.so",
+          "abi": "arm64-v8a",
+          "size": 156976,
+          "sha256": "492ce7701e0c51a40d8328de8084d0f83207cc8b87db57cd6436498ad739ba32",
+          "buildId": null,
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": true
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libapminsighta.so",
+          "abi": "arm64-v8a",
+          "size": 102256,
+          "sha256": "b1a70dabf68e95e1910bb080dbe1c78ae628a0bf7332f7ba41db23d9bbe282c0",
+          "buildId": "9adfb22ec3956c5c77d16f07c70bdaf72422c907",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/arm64-v8a/libapminsightb.so",
+          "abi": "arm64-v8a",
+          "size": 124352,
+          "sha256": "c36885b7189dc5173627ff9afb5a49cb94420b9b98341536b4476b792babab61",
+          "buildId": "719fd291ba13bd2b5b4bc3fa8d328e2144ed1bc9",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libapplovin-native-crash-reporter.so",
+          "abi": "arm64-v8a",
+          "size": 860200,
+          "sha256": "ecf2a7327be482870f4c791392a50cecfeaabb2c76a7224898e9713a18c4c36a",
+          "buildId": "e2f66954998479c0ab5892ff8cc003d70304d5ce",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libbarhopper_v3.so",
+          "abi": "arm64-v8a",
+          "size": 4946720,
+          "sha256": "ec09597e9eb3aee0eb55ae3366da0d4ba416f5aa35a1af0b3811f50ff46743a1",
+          "buildId": "31faf13054616563bd553d8d71a935bb",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": true
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libbuffer_pgl.so",
+          "abi": "arm64-v8a",
+          "size": 9000,
+          "sha256": "d416381c202993e4a03fd6ae0c5b407f1531f61fc45f518ad5b7f4620d5a2133",
+          "buildId": "197328c3ea598c2ec416d0424a6cb9a542d4ee21",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libcipherdb.so",
+          "abi": "arm64-v8a",
+          "size": 3542840,
+          "sha256": "9328ca6c85f0f0dd962545b2fbf30a9a14adeaf9339300e96acb59467df6f97d",
+          "buildId": "73e26027d76d78501c3a3d10f796bdd3da9877a7",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 65536,
+            "loadAligns": [
+              65536
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libconscrypt_jni.so",
+          "abi": "arm64-v8a",
+          "size": 2128224,
+          "sha256": "75dd53f950bf5b9cb87914be99515ea91b2daddf25e1abc5d6207ecf21062a80",
+          "buildId": "bc51ba36ca77b016f691003d9b00d988efda50a2",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 65536,
+            "loadAligns": [
+              65536
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/arm64-v8a/libfile_lock_pgl.so",
+          "abi": "arm64-v8a",
+          "size": 6312,
+          "sha256": "d14096b150b4b2f21263fdb4f1c61eea3fcd76804c776de2395b13dfbe1d8ca0",
+          "buildId": "d110cb6f3edbb540992a7a4e54f02565ad48acba",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libfine.so",
+          "abi": "arm64-v8a",
+          "size": 76520,
+          "sha256": "fa6a3f52f933d5788feccaf36dae2980392ff78861ad567d67a298be778b10e0",
+          "buildId": "658f3f706c12a147ca0656ef6f3840f22a588891",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": false,
+            "minLoadAlign": 4096,
+            "loadAligns": [
+              4096
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/arm64-v8a/libhyphenate.so",
+          "abi": "arm64-v8a",
+          "size": 8653480,
+          "sha256": "e7324d1fe9f013c1a87cd4e9a2d4855f648ec5daa287447317e47af87e3c8521",
+          "buildId": "9e50cf4f4458531fbf1540d0557cee8d56f961d2",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 65536,
+            "loadAligns": [
+              65536
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/arm64-v8a/libimage_processing_util_jni.so",
+          "abi": "arm64-v8a",
+          "size": 29008,
+          "sha256": "3e0071afcdc7e321f839e196d266014182f18d0988e4455acc9857a085b2184e",
+          "buildId": "e667d7f16c83b70a2cec5d8de25bd854a1a2ba53",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libmmkv.so",
+          "abi": "arm64-v8a",
+          "size": 544072,
+          "sha256": "279bb70adddc9ad5cc2861b3cd951052fccd300a2068f651ada898758dc0c9fc",
+          "buildId": "1d4d460b8122bc59765ac014d2cea4a6342c6d14",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 65536,
+            "loadAligns": [
+              65536
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": true
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/arm64-v8a/libmod.so",
+          "abi": "arm64-v8a",
+          "size": 268672,
+          "sha256": "555d28c7c65f8bb26974adab27d4d9e31c01cd674f6e10478fcc77a1727f73e9",
+          "buildId": "9db399d570190687f8804bb17becc5ab1c5ec308",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": true
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libnms.so",
+          "abi": "arm64-v8a",
+          "size": 296712,
+          "sha256": "1db1d9bcf347d38bd7b0fd7a2542d18b2069151f936bf115ff0728e5738a08c9",
+          "buildId": "1e13b556eadee3c697d3e939d191734c416a0c88",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": true
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/arm64-v8a/libpglarmor.so",
+          "abi": "arm64-v8a",
+          "size": 68600,
+          "sha256": "c590266c06f99a194ff209b9c32036191903f0cbe3421919df540851b3bb958c",
+          "buildId": "c538f68176a9d10dd6cb6d708deda226e2569860",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libprotect.so",
+          "abi": "arm64-v8a",
+          "size": 615272,
+          "sha256": "23d0e51e6e104988e61ce9ca6daca3e72c2c585c5958c62776490431abc5d4a2",
+          "buildId": "29431a8cb6e718daa0926c1b2f0db0b6ad211bf2",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": true
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/arm64-v8a/libsigner.so",
+          "abi": "arm64-v8a",
+          "size": 945120,
+          "sha256": "210fcbc181f93bfe444e10af13928424d27be2a3473837488c5a8064d233ab04",
+          "buildId": "6bc1cbb6f8f0c4dbb3f091dfb7dd9a1b595d3c3e",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": true
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libsls_producer.so",
+          "abi": "arm64-v8a",
+          "size": 174016,
+          "sha256": "d93c441303bba0f65dfb55680a009729c2aa4cfaebb651e491919d51fa8ddd0b",
+          "buildId": "95a660623e9df4d66a43590e546bc28bce2161b3",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 65536,
+            "loadAligns": [
+              65536
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/arm64-v8a/libsurface_util_jni.so",
+          "abi": "arm64-v8a",
+          "size": 4832,
+          "sha256": "ee3f0d56f81cc0a301db32dc4fd51274c3216733b4c40172768e38bc5049a265",
+          "buildId": "964a1cbe387c160f0a6286713d31d752e35c6801",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/arm64-v8a/libtt_ugen_layout.so",
+          "abi": "arm64-v8a",
+          "size": 440672,
+          "sha256": "6356784adf27dac5d18cd14a052d4ab9c161fb74eb4df3d4107d00f2549edeb2",
+          "buildId": "0b79305d4f4aecc6960a8cd57aeca75b4e80efbf",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/arm64-v8a/libyyeva.so",
+          "abi": "arm64-v8a",
+          "size": 496784,
+          "sha256": "4257ea628a02cc785958df59c8c420fb956a5267ee20fc5e6a5c9dd1a1bb376e",
+          "buildId": "02d19c496d4c66bc89ca0dfcabe2aca5613195b6",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libBugly_Native.so",
+          "abi": "armeabi-v7a",
+          "size": 182320,
+          "sha256": "4371a120224530de6b0522f82e4fab656f43fa0377c168d6ca81b9aacdcb4bd3",
+          "buildId": "6d6208d619e458a40d44ffd6b1014f776acf50be",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": false,
+            "minLoadAlign": 4096,
+            "loadAligns": [
+              4096
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/armeabi-v7a/libC++_Shared.so",
+          "abi": "armeabi-v7a",
+          "size": 19988,
+          "sha256": "fbf6948aa860f2c40492c55ceb15ceaedd9eb0245ec7d0d8d04d7d6e224c519e",
+          "buildId": "efeb10a9442c1089ee8bbcf4347a564a1e5b9fd0",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": false,
+            "minLoadAlign": 4096,
+            "loadAligns": [
+              4096
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libapminsighta.so",
+          "abi": "armeabi-v7a",
+          "size": 85512,
+          "sha256": "bb08cd264170375bb94ac11ec08fb3c161b4ee72a376cf05aceb7c0f0a13db08",
+          "buildId": "cbdeabfc2ff11bfbcecb53f19e4268d8dacd974c",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/armeabi-v7a/libapminsightb.so",
+          "abi": "armeabi-v7a",
+          "size": 100368,
+          "sha256": "ffae9546e59fc4e136dc9cfd54451a131c7e523454fba45e36299d4e3f60b0a5",
+          "buildId": "e31c73692abd400e5bf37d13825c51f36902b79b",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libapplovin-native-crash-reporter.so",
+          "abi": "armeabi-v7a",
+          "size": 500664,
+          "sha256": "26814da52e1ed103b7adba975f5214b8f5fea21209efcd8dea1d0bb41e343d7c",
+          "buildId": "b54a18d765cb32aafd367ad77411c320d0280c8c",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libbarhopper_v3.so",
+          "abi": "armeabi-v7a",
+          "size": 3244440,
+          "sha256": "b3c162c69e4906b816227ae116bfd8b9ff19cfdd58a3de0c9a9b110e030063e9",
+          "buildId": "2f828d569993ab52e65a7c056d4bb095",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": false,
+            "minLoadAlign": 4096,
+            "loadAligns": [
+              4096
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_FILLS_REMAINING_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libbuffer.so",
+          "abi": "armeabi-v7a",
+          "size": 18000,
+          "sha256": "4bd13a739e569f27ee39788f5d3427c8d8663c614afd590f2322f500a3d737e4",
+          "buildId": "196dc8d664a42fa31ca4fb7fa6b3881280fb88aa",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": true
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libcipherdb.so",
+          "abi": "armeabi-v7a",
+          "size": 2655388,
+          "sha256": "5dba6bd25f6f5e790c9b087580a59e43328fa2439f90248ff5b25618d73e9c79",
+          "buildId": "8d21a835ead38037acf104e6e8c4e667967ae1fd",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": false,
+            "minLoadAlign": 4096,
+            "loadAligns": [
+              4096
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libconscrypt_jni.so",
+          "abi": "armeabi-v7a",
+          "size": 1275900,
+          "sha256": "5ba6e9cc89d38f304a75ae3e9a4f118e0b5a07fe32cd5b4288a41407f599fe42",
+          "buildId": "fb9f5fc5afce1c36b79489a3c2e9a86a27140e25",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": false,
+            "minLoadAlign": 4096,
+            "loadAligns": [
+              4096
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/armeabi-v7a/libfile_lock.so",
+          "abi": "armeabi-v7a",
+          "size": 18000,
+          "sha256": "e87b771137daa62ae1277d0a9e195806f906d5d6f2cbd9fa557d9ef532c0a9ea",
+          "buildId": "fc045269b14182b2cf117f74e78bb130f1c92ebf",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": true
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libfine.so",
+          "abi": "armeabi-v7a",
+          "size": 60100,
+          "sha256": "f27c0baec583ee4da90fffe523dfbfbdcbef8e2c101ab6d320dc0e04ce86f232",
+          "buildId": "a192e3aad2f47e10668261226449630774628a86",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": false,
+            "minLoadAlign": 4096,
+            "loadAligns": [
+              4096
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/armeabi-v7a/libhyphenate.so",
+          "abi": "armeabi-v7a",
+          "size": 6256544,
+          "sha256": "2c4b06adfbf059049719e14654bebd975a8a23f32cf8a95b7609a881f5c8e3d1",
+          "buildId": "252ba0d1285cdd9b7f938a1d25152497991135bf",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": false,
+            "minLoadAlign": 4096,
+            "loadAligns": [
+              4096
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/armeabi-v7a/libimage_processing_util_jni.so",
+          "abi": "armeabi-v7a",
+          "size": 20380,
+          "sha256": "e48e356bbe1902ae9a66178a4a0141c993b82ee9f70dde52ad83e4af3eca984f",
+          "buildId": "12e91d3874791a1d92920ec94bc2690acebe48aa",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libmmkv.so",
+          "abi": "armeabi-v7a",
+          "size": 325828,
+          "sha256": "200f43b21b19d2277c38d603c47c927146a31b29d9e0b1d80a4b7e92fa0e2426",
+          "buildId": "9866df1a8cdc5ba94893f14b49353d7142953843",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": false,
+            "minLoadAlign": 4096,
+            "loadAligns": [
+              4096
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/armeabi-v7a/libmod.so",
+          "abi": "armeabi-v7a",
+          "size": 143772,
+          "sha256": "35a37c36f750fe9c7b2c758dbb801abce283b845bc0a07dd056f56e78b532214",
+          "buildId": "4886b6edbb4b30462cd59a422512c16a47f0e850",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": true
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libnms.so",
+          "abi": "armeabi-v7a",
+          "size": 190216,
+          "sha256": "fccc009063c194ce39013d70c542768b3e2d305c238dd24a4e3e13e242265083",
+          "buildId": "5e133b90b02da1f0cf892011c855a4e81e971cf7",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/armeabi-v7a/libpglarmor.so",
+          "abi": "armeabi-v7a",
+          "size": 45660,
+          "sha256": "04c31417df45ba69257ef0c7e25e8609ba838139dcafb7f62d10a505363def3f",
+          "buildId": "d0309e0c667030eab1d179e893f25b27f1ac986f",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libprotect.so",
+          "abi": "armeabi-v7a",
+          "size": 487152,
+          "sha256": "a393558d74af983ecc79c5eff7b66445bf42838822cc2825896bcdf7709a3336",
+          "buildId": "6d77b2a57ca6e534afe2f1b42dacb5b4c0e6a361",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": true
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/armeabi-v7a/libsigner.so",
+          "abi": "armeabi-v7a",
+          "size": 896300,
+          "sha256": "8b22bfeeeab007a63a8f9fae0766397acb58a7f89b04e8ac53c83cf9fdcd6902",
+          "buildId": "eb38a2f6cf439e45f23757e92d932a2566068d56",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libsls_producer.so",
+          "abi": "armeabi-v7a",
+          "size": 116320,
+          "sha256": "766711b1e4a231c2068686cf8cf888a9531710fe1f7842027d745ce9ad0502ae",
+          "buildId": "111457f32ba52c8ed2748ed344609524ecd650dc",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": false,
+            "minLoadAlign": 4096,
+            "loadAligns": [
+              4096
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/armeabi-v7a/libsurface_util_jni.so",
+          "abi": "armeabi-v7a",
+          "size": 3440,
+          "sha256": "f110d6a305fef5be5664d58cfb054366b002bc516066b4ec880c38a68428756f",
+          "buildId": "9c4bf428125edd1dc6796d75abaa3aede32de4b5",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libtobEmbedPagEncrypt.so",
+          "abi": "armeabi-v7a",
+          "size": 5792,
+          "sha256": "b444cdeccdb38328c1b843ae52330b0ea1bd4346e47a94624f844efc6a4a0364",
+          "buildId": "b0bc4d16a048e479e8386834a0ec907e43ebeb62",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        },
+        {
+          "path": "lib/armeabi-v7a/libtt_ugen_layout.so",
+          "abi": "armeabi-v7a",
+          "size": 222336,
+          "sha256": "d7e81e3aae88833ab598507fabefe384c72d4d830965f41648f40a692bd1568b",
+          "buildId": "a30bcdce162afd9c708b6ae309d86763c5a8fdcc",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        },
+        {
+          "path": "lib/armeabi-v7a/libyyeva.so",
+          "abi": "armeabi-v7a",
+          "size": 305248,
+          "sha256": "eb07dceee6f9aa8dcebed8396270f0dec3e7443b8ab3cd923a7adc62af714760",
+          "buildId": "6e9a30618410dc3e1f96e4cf57ab4c753faf7964",
+          "requires16KB": false,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": []
+        }
+      ],
+      "nativeSummary": {
+        "nativeLibraryCount": 48,
+        "abis": [
+          "arm64-v8a",
+          "armeabi-v7a"
+        ],
+        "compatible16KB": false,
+        "incompatible16KB": [
+          "lib/arm64-v8a/libBugly_Native.so",
+          "lib/arm64-v8a/libC++_Shared.so",
+          "lib/arm64-v8a/libapminsighta.so",
+          "lib/arm64-v8a/libapminsightb.so",
+          "lib/arm64-v8a/libapplovin-native-crash-reporter.so",
+          "lib/arm64-v8a/libbuffer_pgl.so",
+          "lib/arm64-v8a/libcipherdb.so",
+          "lib/arm64-v8a/libconscrypt_jni.so",
+          "lib/arm64-v8a/libfile_lock_pgl.so",
+          "lib/arm64-v8a/libfine.so",
+          "lib/arm64-v8a/libhyphenate.so",
+          "lib/arm64-v8a/libimage_processing_util_jni.so",
+          "lib/arm64-v8a/libpglarmor.so",
+          "lib/arm64-v8a/libsls_producer.so",
+          "lib/arm64-v8a/libsurface_util_jni.so",
+          "lib/arm64-v8a/libtt_ugen_layout.so",
+          "lib/arm64-v8a/libyyeva.so"
+        ],
+        "packerAssetPayloads": [
+          "assets/ijm_lib/arm64-v8a/libexec.so",
+          "assets/ijm_lib/arm64-v8a/libexecmain.so",
+          "assets/ijm_lib/armeabi/libexec.so",
+          "assets/ijm_lib/armeabi/libexecmain.so",
+          "assets/ijm_lib/x86/libexec.so",
+          "assets/ijm_lib/x86/libexecmain.so",
+          "assets/ijm_lib/x86_64/libexec.so",
+          "assets/ijm_lib/x86_64/libexecmain.so"
+        ]
+      },
+      "zipAlignment": {
+        "verified16KB": true,
+        "exitCode": 0
+      },
+      "signing": {
+        "verified": true,
+        "schemes": {
+          "v1": true,
+          "v2": true,
+          "v3": true,
+          "v3_1": false,
+          "v4": false
+        },
+        "signerCount": 1,
+        "certificateSha256": "672352f16d4a45f19b4feba92cb6dfc4a23afc37519b5cf5d64e42e5f508caac",
+        "certificateDn": "CN=Loklok Mod Signing, O=Loklok Mod Local Dev, C=ID"
+      },
+      "compatibility": {
+        "x86_64Host": {
+          "status": "X86_64_REQUIRES_ARM_TRANSLATION",
+          "risk": "HIGH_KNOWN_RISK",
+          "note": "ARM-only native libraries on x86_64 runtime require ARM translation; Phase 4 Berberis UndefinedInsnThunk/SIGILL risk. Verify with device/emulator logs; x86_64 diagnostic PASS does not prove ARM translation works."
+        },
+        "arm64Device": "requires device profile"
+      },
+      "issues": [
+        "16KB_ELF_NONCOMPLIANT:17"
+      ]
+    },
+    {
+      "path": "compatibility-test/artifacts/arm64-v8a/baseline.apk",
+      "sizeBytes": 661691,
+      "sha256": "9945eaf229318a846827fafce4f8779d90a467a6b283693a9840cd1e8b0f6bc1",
+      "badging": {
+        "applicationId": "dev.compatibility.baseline",
+        "versionCode": 1,
+        "versionName": "1.0",
+        "minSdk": 23,
+        "targetSdk": 35,
+        "launchableActivity": "dev.compatibility.core.DiagActivity",
+        "abis": []
+      },
+      "abiProfile": {
+        "profile": "ABI_INDEPENDENT",
+        "hasArm64": false,
+        "hasArm32": false,
+        "hasX8664": false,
+        "hasX86": false
+      },
+      "nativeLibraries": [],
+      "nativeSummary": {
+        "nativeLibraryCount": 0,
+        "abis": [],
+        "compatible16KB": true,
+        "incompatible16KB": [],
+        "packerAssetPayloads": []
+      },
+      "zipAlignment": {
+        "verified16KB": true,
+        "exitCode": 0
+      },
+      "signing": {
+        "verified": true,
+        "schemes": {
+          "v1": true,
+          "v2": true,
+          "v3": true,
+          "v3_1": false,
+          "v4": false
+        },
+        "signerCount": 1,
+        "certificateSha256": "e57c81d0a7aab08161016cd7435e37f6f911b7d941ade24a7751abd49069bed2",
+        "certificateDn": "CN=Compatibility Test Dev, O=Compatibility Test, C=ID"
+      },
+      "compatibility": {
+        "x86_64Host": {
+          "status": "COMPATIBLE_ABI_INDEPENDENT",
+          "risk": "NONE",
+          "note": "No native libraries; no ARM translation dependency."
+        },
+        "arm64Device": "requires device profile"
+      },
+      "issues": []
+    },
+    {
+      "path": "compatibility-test/artifacts/arm64-v8a/mmkv-1.2.5.apk",
+      "sizeBytes": 1237806,
+      "sha256": "04b7001f6a19f17f3c7ca54fc264efc0d1f0bbc0181dd8a6cdac880c22644967",
+      "badging": {
+        "applicationId": "dev.compatibility.mmkvlegacy",
+        "versionCode": 1,
+        "versionName": "1.0-arm64",
+        "minSdk": 23,
+        "targetSdk": 35,
+        "launchableActivity": "dev.compatibility.core.DiagActivity",
+        "abis": [
+          "arm64-v8a"
+        ]
+      },
+      "abiProfile": {
+        "profile": "NATIVE_LIBS",
+        "hasArm64": true,
+        "hasArm32": false,
+        "hasX8664": false,
+        "hasX86": false
+      },
+      "nativeLibraries": [
+        {
+          "path": "lib/arm64-v8a/libmmkv.so",
+          "abi": "arm64-v8a",
+          "size": 544072,
+          "sha256": "279bb70adddc9ad5cc2861b3cd951052fccd300a2068f651ada898758dc0c9fc",
+          "buildId": "1d4d460b8122bc59765ac014d2cea4a6342c6d14",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 65536,
+            "loadAligns": [
+              65536
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_END_16K_ALIGNED",
+            "compatible16KB": true
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        }
+      ],
+      "nativeSummary": {
+        "nativeLibraryCount": 1,
+        "abis": [
+          "arm64-v8a"
+        ],
+        "compatible16KB": true,
+        "incompatible16KB": [],
+        "packerAssetPayloads": []
+      },
+      "zipAlignment": {
+        "verified16KB": true,
+        "exitCode": 0
+      },
+      "signing": {
+        "verified": true,
+        "schemes": {
+          "v1": true,
+          "v2": true,
+          "v3": true,
+          "v3_1": false,
+          "v4": false
+        },
+        "signerCount": 1,
+        "certificateSha256": "e57c81d0a7aab08161016cd7435e37f6f911b7d941ade24a7751abd49069bed2",
+        "certificateDn": "CN=Compatibility Test Dev, O=Compatibility Test, C=ID"
+      },
+      "compatibility": {
+        "x86_64Host": {
+          "status": "X86_64_REQUIRES_ARM_TRANSLATION",
+          "risk": "HIGH_KNOWN_RISK",
+          "note": "ARM-only native libraries on x86_64 runtime require ARM translation; Phase 4 Berberis UndefinedInsnThunk/SIGILL risk. Verify with device/emulator logs; x86_64 diagnostic PASS does not prove ARM translation works."
+        },
+        "arm64Device": "requires device profile"
+      },
+      "issues": []
+    },
+    {
+      "path": "compatibility-test/artifacts/arm64-v8a/mmkv-latest.apk",
+      "sizeBytes": 1853091,
+      "sha256": "ff65c85f321e88916af4b6aa34eebc18afe3fa0781e48ef1d7c1486e9bdd99de",
+      "badging": {
+        "applicationId": "dev.compatibility.mmkvlCurrent",
+        "versionCode": 1,
+        "versionName": "1.0-arm64",
+        "minSdk": 23,
+        "targetSdk": 35,
+        "launchableActivity": "dev.compatibility.core.DiagActivity",
+        "abis": [
+          "arm64-v8a"
+        ]
+      },
+      "abiProfile": {
+        "profile": "NATIVE_LIBS",
+        "hasArm64": true,
+        "hasArm32": false,
+        "hasX8664": false,
+        "hasX86": false
+      },
+      "nativeLibraries": [
+        {
+          "path": "lib/arm64-v8a/libmmkv.so",
+          "abi": "arm64-v8a",
+          "size": 1155504,
+          "sha256": "3c7d2a2676da6cc3683450f2d086b1aa02388a199c8052acde5226af45c036cd",
+          "buildId": "97b735538c4757abfcf1d0661fe8bccc0ff16872",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_FILLS_REMAINING_LOAD",
+            "compatible16KB": true
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        }
+      ],
+      "nativeSummary": {
+        "nativeLibraryCount": 1,
+        "abis": [
+          "arm64-v8a"
+        ],
+        "compatible16KB": true,
+        "incompatible16KB": [],
+        "packerAssetPayloads": []
+      },
+      "zipAlignment": {
+        "verified16KB": true,
+        "exitCode": 0
+      },
+      "signing": {
+        "verified": true,
+        "schemes": {
+          "v1": true,
+          "v2": true,
+          "v3": true,
+          "v3_1": false,
+          "v4": false
+        },
+        "signerCount": 1,
+        "certificateSha256": "e57c81d0a7aab08161016cd7435e37f6f911b7d941ade24a7751abd49069bed2",
+        "certificateDn": "CN=Compatibility Test Dev, O=Compatibility Test, C=ID"
+      },
+      "compatibility": {
+        "x86_64Host": {
+          "status": "X86_64_REQUIRES_ARM_TRANSLATION",
+          "risk": "HIGH_KNOWN_RISK",
+          "note": "ARM-only native libraries on x86_64 runtime require ARM translation; Phase 4 Berberis UndefinedInsnThunk/SIGILL risk. Verify with device/emulator logs; x86_64 diagnostic PASS does not prove ARM translation works."
+        },
+        "arm64Device": "requires device profile"
+      },
+      "issues": []
+    },
+    {
+      "path": "compatibility-test/artifacts/arm64-v8a/native-logging.apk",
+      "sizeBytes": 682563,
+      "sha256": "622ef492977f9f96bac5c89e7c1a9367acb57b80ae1168fe2392aeb49fac147d",
+      "badging": {
+        "applicationId": "dev.compatibility.nativelogging",
+        "versionCode": 1,
+        "versionName": "1.0-arm64",
+        "minSdk": 23,
+        "targetSdk": 35,
+        "launchableActivity": "dev.compatibility.core.DiagActivity",
+        "abis": [
+          "arm64-v8a"
+        ]
+      },
+      "abiProfile": {
+        "profile": "NATIVE_LIBS",
+        "hasArm64": true,
+        "hasArm32": false,
+        "hasX8664": false,
+        "hasX86": false
+      },
+      "nativeLibraries": [
+        {
+          "path": "lib/arm64-v8a/libnativelogging.so",
+          "abi": "arm64-v8a",
+          "size": 5200,
+          "sha256": "50b89f42f558864b995aa4aa410a16c7b56c1f21ed39e54ca148fd5cd035d751",
+          "buildId": "0a28e24fd10085175978360b54334736f25604cb",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_FILLS_REMAINING_LOAD",
+            "compatible16KB": true
+          },
+          "jniSymbols": [
+            "JNI_OnLoad",
+            "Java_dev_compatibility_nativelogging_NativeBridge_probe"
+          ]
+        }
+      ],
+      "nativeSummary": {
+        "nativeLibraryCount": 1,
+        "abis": [
+          "arm64-v8a"
+        ],
+        "compatible16KB": true,
+        "incompatible16KB": [],
+        "packerAssetPayloads": []
+      },
+      "zipAlignment": {
+        "verified16KB": true,
+        "exitCode": 0
+      },
+      "signing": {
+        "verified": true,
+        "schemes": {
+          "v1": true,
+          "v2": true,
+          "v3": true,
+          "v3_1": false,
+          "v4": false
+        },
+        "signerCount": 1,
+        "certificateSha256": "e57c81d0a7aab08161016cd7435e37f6f911b7d941ade24a7751abd49069bed2",
+        "certificateDn": "CN=Compatibility Test Dev, O=Compatibility Test, C=ID"
+      },
+      "compatibility": {
+        "x86_64Host": {
+          "status": "X86_64_REQUIRES_ARM_TRANSLATION",
+          "risk": "HIGH_KNOWN_RISK",
+          "note": "ARM-only native libraries on x86_64 runtime require ARM translation; Phase 4 Berberis UndefinedInsnThunk/SIGILL risk. Verify with device/emulator logs; x86_64 diagnostic PASS does not prove ARM translation works."
+        },
+        "arm64Device": "requires device profile"
+      },
+      "issues": []
+    },
+    {
+      "path": "compatibility-test/artifacts/x86_64/mmkv-1.2.5.apk",
+      "sizeBytes": 1279002,
+      "sha256": "743833b68731dd790708483bc464ec3129a55c03f93ff615049a1d173c388f3e",
+      "badging": {
+        "applicationId": "dev.compatibility.mmkvlegacy",
+        "versionCode": 1,
+        "versionName": "1.0-x86_64",
+        "minSdk": 23,
+        "targetSdk": 35,
+        "launchableActivity": "dev.compatibility.core.DiagActivity",
+        "abis": [
+          "x86_64"
+        ]
+      },
+      "abiProfile": {
+        "profile": "NATIVE_LIBS",
+        "hasArm64": false,
+        "hasArm32": false,
+        "hasX8664": true,
+        "hasX86": false
+      },
+      "nativeLibraries": [
+        {
+          "path": "lib/x86_64/libmmkv.so",
+          "abi": "x86_64",
+          "size": 585272,
+          "sha256": "664ee669e48d7069631c509b408236ccf01675dbd1821fdb0ca563333f1577a1",
+          "buildId": "70071df68185990c879586392caebb91a57371d8",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": false,
+            "minLoadAlign": 4096,
+            "loadAligns": [
+              4096
+            ],
+            "relroCompliant": false,
+            "relroReason": "RELRO_END_UNALIGNED_AND_WRITABLE_DATA_FOLLOWS_IN_LOAD",
+            "compatible16KB": false
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        }
+      ],
+      "nativeSummary": {
+        "nativeLibraryCount": 1,
+        "abis": [
+          "x86_64"
+        ],
+        "compatible16KB": false,
+        "incompatible16KB": [
+          "lib/x86_64/libmmkv.so"
+        ],
+        "packerAssetPayloads": []
+      },
+      "zipAlignment": {
+        "verified16KB": true,
+        "exitCode": 0
+      },
+      "signing": {
+        "verified": true,
+        "schemes": {
+          "v1": true,
+          "v2": true,
+          "v3": true,
+          "v3_1": false,
+          "v4": false
+        },
+        "signerCount": 1,
+        "certificateSha256": "e57c81d0a7aab08161016cd7435e37f6f911b7d941ade24a7751abd49069bed2",
+        "certificateDn": "CN=Compatibility Test Dev, O=Compatibility Test, C=ID"
+      },
+      "compatibility": {
+        "x86_64Host": {
+          "status": "COMPATIBLE_X86_64_NATIVE",
+          "risk": "LOW",
+          "note": "x86_64 native library packaged; no ARM translation needed for x86_64 runtime."
+        },
+        "arm64Device": "requires device profile"
+      },
+      "issues": [
+        "16KB_ELF_NONCOMPLIANT:1"
+      ]
+    },
+    {
+      "path": "compatibility-test/artifacts/x86_64/mmkv-latest.apk",
+      "sizeBytes": 1836560,
+      "sha256": "e994f064c24ba7a466d85e4c08fdc87c213fc2dc44f3e8851d6c931614ed223b",
+      "badging": {
+        "applicationId": "dev.compatibility.mmkvlCurrent",
+        "versionCode": 1,
+        "versionName": "1.0-x86_64",
+        "minSdk": 23,
+        "targetSdk": 35,
+        "launchableActivity": "dev.compatibility.core.DiagActivity",
+        "abis": [
+          "x86_64"
+        ]
+      },
+      "abiProfile": {
+        "profile": "NATIVE_LIBS",
+        "hasArm64": false,
+        "hasArm32": false,
+        "hasX8664": true,
+        "hasX86": false
+      },
+      "nativeLibraries": [
+        {
+          "path": "lib/x86_64/libmmkv.so",
+          "abi": "x86_64",
+          "size": 1138984,
+          "sha256": "8da46634aace5e76f2ee5f9d170f155b8e5a4a72cd92b57246a7cd6eba7a6ce5",
+          "buildId": "bf8012bf404cde192ae4724d4b880be15f6a4fbd",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_FILLS_REMAINING_LOAD",
+            "compatible16KB": true
+          },
+          "jniSymbols": [
+            "JNI_OnLoad"
+          ]
+        }
+      ],
+      "nativeSummary": {
+        "nativeLibraryCount": 1,
+        "abis": [
+          "x86_64"
+        ],
+        "compatible16KB": true,
+        "incompatible16KB": [],
+        "packerAssetPayloads": []
+      },
+      "zipAlignment": {
+        "verified16KB": true,
+        "exitCode": 0
+      },
+      "signing": {
+        "verified": true,
+        "schemes": {
+          "v1": true,
+          "v2": true,
+          "v3": true,
+          "v3_1": false,
+          "v4": false
+        },
+        "signerCount": 1,
+        "certificateSha256": "e57c81d0a7aab08161016cd7435e37f6f911b7d941ade24a7751abd49069bed2",
+        "certificateDn": "CN=Compatibility Test Dev, O=Compatibility Test, C=ID"
+      },
+      "compatibility": {
+        "x86_64Host": {
+          "status": "COMPATIBLE_X86_64_NATIVE",
+          "risk": "LOW",
+          "note": "x86_64 native library packaged; no ARM translation needed for x86_64 runtime."
+        },
+        "arm64Device": "requires device profile"
+      },
+      "issues": []
+    },
+    {
+      "path": "compatibility-test/artifacts/x86_64/native-logging.apk",
+      "sizeBytes": 682542,
+      "sha256": "e7b08b343531d841387cb0c351ad7099ede4216806e6abc36b9b2ae4999499c2",
+      "badging": {
+        "applicationId": "dev.compatibility.nativelogging",
+        "versionCode": 1,
+        "versionName": "1.0-x86_64",
+        "minSdk": 23,
+        "targetSdk": 35,
+        "launchableActivity": "dev.compatibility.core.DiagActivity",
+        "abis": [
+          "x86_64"
+        ]
+      },
+      "abiProfile": {
+        "profile": "NATIVE_LIBS",
+        "hasArm64": false,
+        "hasArm32": false,
+        "hasX8664": true,
+        "hasX86": false
+      },
+      "nativeLibraries": [
+        {
+          "path": "lib/x86_64/libnativelogging.so",
+          "abi": "x86_64",
+          "size": 5184,
+          "sha256": "17cea1b5a0bf438770544023714c1c8adfd5b6a6ccd17a83535f0d91335464c4",
+          "buildId": "ce81e8c8178215a75293aa115c64153cc8b8742f",
+          "requires16KB": true,
+          "elf16KB": {
+            "loadAlignOk": true,
+            "minLoadAlign": 16384,
+            "loadAligns": [
+              16384
+            ],
+            "relroCompliant": true,
+            "relroReason": "RELRO_FILLS_REMAINING_LOAD",
+            "compatible16KB": true
+          },
+          "jniSymbols": [
+            "JNI_OnLoad",
+            "Java_dev_compatibility_nativelogging_NativeBridge_probe"
+          ]
+        }
+      ],
+      "nativeSummary": {
+        "nativeLibraryCount": 1,
+        "abis": [
+          "x86_64"
+        ],
+        "compatible16KB": true,
+        "incompatible16KB": [],
+        "packerAssetPayloads": []
+      },
+      "zipAlignment": {
+        "verified16KB": true,
+        "exitCode": 0
+      },
+      "signing": {
+        "verified": true,
+        "schemes": {
+          "v1": true,
+          "v2": true,
+          "v3": true,
+          "v3_1": false,
+          "v4": false
+        },
+        "signerCount": 1,
+        "certificateSha256": "e57c81d0a7aab08161016cd7435e37f6f911b7d941ade24a7751abd49069bed2",
+        "certificateDn": "CN=Compatibility Test Dev, O=Compatibility Test, C=ID"
+      },
+      "compatibility": {
+        "x86_64Host": {
+          "status": "COMPATIBLE_X86_64_NATIVE",
+          "risk": "LOW",
+          "note": "x86_64 native library packaged; no ARM translation needed for x86_64 runtime."
+        },
+        "arm64Device": "requires device profile"
+      },
+      "issues": []
+    }
+  ],
+  "device": null,
+  "summary": {
+    "apkCount": 9,
+    "allZipAligned16KB": true,
+    "allSigningVerified": false,
+    "incompatible16KBTotal": 35,
+    "translationRequiredOnX86_64": [
+      "release.apk",
+      "work/verify/patched-permanent.apk",
+      "compatibility-test/artifacts/arm64-v8a/mmkv-1.2.5.apk",
+      "compatibility-test/artifacts/arm64-v8a/mmkv-latest.apk",
+      "compatibility-test/artifacts/arm64-v8a/native-logging.apk"
+    ]
+  }
+}

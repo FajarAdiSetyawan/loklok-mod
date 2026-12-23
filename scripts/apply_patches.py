@@ -4,7 +4,8 @@
 Does not modify the input. For every target it:
   1. locates the entry via the central directory (tolerant of the malformed container),
   2. decompresses and asserts the patch anchor is present exactly once,
-  3. writes the patched payload to <outdir>/<sanitized-name>,
+  3. writes the patched payload to <outdir>/<sanitized-name> (the dex header's
+     SHA-1 and adler32 are recomputed after the equal-length rename),
   4. records the entry name -> payload path mapping in <outdir>/replace.json.
 
 That JSON is consumed by scripts/rawcopy.py to build a clean, re-signable APK while
@@ -14,6 +15,7 @@ Usage:
   python3 scripts/apply_patches.py release.apk build/patch
   python3 scripts/rawcopy.py release.apk build/clean.apk build/patch/replace.json
 """
+import hashlib
 import json
 import os
 import struct
@@ -80,6 +82,21 @@ def payload(data, rec):
     return None
 
 
+def recompute_dex_header(blob):
+    """Refresh the dex SHA-1 (offset 12) and adler32 (offset 8) after a rename.
+
+    The header fields cover the bytes that follow them, so they must be updated
+    in this order: SHA-1 first, then adler32 over [12:]. Equal-length string
+    edits keep every table and offset stable; only these 24 header bytes change.
+    """
+    if blob[:4] != b"dex\n":
+        sys.exit("not a dex file (bad magic)")
+    buf = bytearray(blob)
+    buf[12:32] = hashlib.sha1(bytes(buf[32:])).digest()
+    struct.pack_into("<I", buf, 8, zlib.adler32(bytes(buf[12:])) & 0xFFFFFFFF)
+    return bytes(buf)
+
+
 def patch_once(blob, old, new, label):
     if len(old) != len(new):
         sys.exit(f"{label}: replacement must be equal length "
@@ -107,6 +124,7 @@ def main():
             sys.exit(f"could not extract {entry}")
         for old, new in DEX_PATCHES:
             blob = patch_once(blob, old, new, entry)
+        blob = recompute_dex_header(blob)
         out = os.path.join(outdir, "classes.dex")
         open(out, "wb").write(blob)
         replace[entry] = out

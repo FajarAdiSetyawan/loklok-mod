@@ -1,0 +1,26 @@
+Phase 6 physical device check — 2026-12-23 (WIB)
+Target serial: <redacted>
+
+Identity verified while connected (read-only ADB shell):
+  ro.product.device=whyred
+  ro.product.model=Redmi Note 5 Pro
+  ro.product.manufacturer=Xiaomi
+  ro.build.version.release=15
+  ro.build.version.sdk=35
+  ro.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+  ro.kernel.qemu= (empty)
+  ro.hardware=qcom
+  uname -m=aarch64
+  getconf PAGE_SIZE=4096
+  Installed packages: com.woden.celestis (test packages absent before install)
+
+Attempted Phase 5 APK installation for runtime harness:
+  adb -s <serial> install -r artifacts/arm64-v8a/baseline.apk
+  Result: device not found (adb: device '<serial>' not found)
+  Follow-up: adb devices -l -> empty; adb mdns services -> empty; dns-sd browse -> empty.
+  No Phase 5 test APK was installed. No uninstall/clear-data/root/Frida was used.
+  Original com.woden.celestis was not modified.
+
+Status: runtime physical testing BLOCKED_BY_EXTERNAL_RUNTIME (device disconnected
+before installation/launch). Run compatibility-test/scripts/run-physical-tests.py again
+when the authorized device is connected and awake.

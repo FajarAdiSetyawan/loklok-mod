@@ -1,0 +1,16 @@
+ZIP: /Users/fajaradisetyawan/Documents/Github/Mod/loklok-mod/compatibility-test/compatibility-test-phase5-artifacts.zip
+Size: 5866454 bytes
+SHA-256: c8e9134d067c91f95f78609e341800aaefdbc43da69a6ac2751725a1acc7f2d3
+  artifacts/arm64-v8a/baseline.apk
+  artifacts/arm64-v8a/mmkv-1.2.5.apk
+  artifacts/arm64-v8a/mmkv-latest.apk
+  artifacts/arm64-v8a/native-logging.apk
+  artifacts/x86_64/mmkv-1.2.5.apk
+  artifacts/x86_64/mmkv-latest.apk
+  artifacts/x86_64/native-logging.apk
+  artifacts/build-manifest.json
+  artifacts/SHA256SUMS.txt
+  README.md
+  TESTING.md
+  artifacts/README.md
+  reports/build-verification.md

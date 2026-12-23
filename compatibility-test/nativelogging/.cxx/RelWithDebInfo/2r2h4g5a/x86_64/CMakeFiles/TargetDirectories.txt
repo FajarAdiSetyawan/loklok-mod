@@ -1,0 +1,3 @@
+/Users/fajaradisetyawan/Documents/Github/Mod/loklok-mod/compatibility-test/nativelogging/.cxx/RelWithDebInfo/2r2h4g5a/x86_64/CMakeFiles/nativelogging.dir
+/Users/fajaradisetyawan/Documents/Github/Mod/loklok-mod/compatibility-test/nativelogging/.cxx/RelWithDebInfo/2r2h4g5a/x86_64/CMakeFiles/edit_cache.dir
+/Users/fajaradisetyawan/Documents/Github/Mod/loklok-mod/compatibility-test/nativelogging/.cxx/RelWithDebInfo/2r2h4g5a/x86_64/CMakeFiles/rebuild_cache.dir

@@ -19,6 +19,12 @@ Each anchor occurs **exactly once** in its entry — verified. `apply_patches.py
 this and aborts if an occurrence count differs, so a wrong input build fails loudly instead
 of silently patching the wrong place.
 
+After the `classes.dex` rename the script recomputes the dex header SHA-1 (offset 12) and
+adler32 (offset 8), in that order. This was restored on 2026-12-22 (the script had briefly
+omitted it); the result is byte-identical to the accepted published `classes.dex`
+(`sha256 ba9890e5…`). The published release asset `87100e…` contains patch 1 and patch 2
+(arm64) only; patch 3 is present in fresh builds from this repo, not in that asset.
+
 ## Effect of each patch
 
 **1 — keygate.** The dpmods mod resolves its dialog class by name from native code. The

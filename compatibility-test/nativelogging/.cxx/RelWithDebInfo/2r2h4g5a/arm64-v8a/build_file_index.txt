@@ -1,0 +1,1 @@
+/Users/fajaradisetyawan/Documents/Github/Mod/loklok-mod/compatibility-test/nativelogging/src/main/cpp/CMakeLists.txt

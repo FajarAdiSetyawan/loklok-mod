@@ -1,0 +1,731 @@
+> Task :core:preBuild UP-TO-DATE
+> Task :core:preReleaseBuild UP-TO-DATE
+> Task :core:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :core:mergeReleaseNativeLibs NO-SOURCE
+> Task :core:copyReleaseJniLibsProjectOnly UP-TO-DATE
+> Task :core:generateReleaseResources UP-TO-DATE
+> Task :core:packageReleaseResources UP-TO-DATE
+> Task :core:processReleaseNavigationResources UP-TO-DATE
+> Task :baseline:preBuild UP-TO-DATE
+> Task :baseline:preReleaseBuild UP-TO-DATE
+> Task :baseline:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :nativelogging:preBuild UP-TO-DATE
+> Task :nativelogging:preArm64ReleaseBuild UP-TO-DATE
+> Task :baseline:mergeReleaseNativeLibs NO-SOURCE
+> Task :baseline:stripReleaseDebugSymbols NO-SOURCE
+> Task :baseline:extractReleaseNativeSymbolTables NO-SOURCE
+> Task :mmkvLatest:preBuild UP-TO-DATE
+> Task :core:parseReleaseLocalResources UP-TO-DATE
+> Task :baseline:mergeReleaseNativeDebugMetadata NO-SOURCE
+> Task :mmkvlegacy:preBuild UP-TO-DATE
+> Task :mmkvlegacy:preArm64ReleaseBuild UP-TO-DATE
+> Task :mmkvlegacy:mergeArm64ReleaseJniLibFolders UP-TO-DATE
+> Task :core:generateReleaseRFile UP-TO-DATE
+> Task :baseline:checkReleaseDuplicateClasses UP-TO-DATE
+> Task :baseline:generateReleaseResources UP-TO-DATE
+> Task :mmkvLatest:preArm64ReleaseBuild UP-TO-DATE
+> Task :mmkvlegacy:mergeArm64ReleaseNativeLibs UP-TO-DATE
+> Task :baseline:packageReleaseResources UP-TO-DATE
+> Task :mmkvlegacy:stripArm64ReleaseDebugSymbols UP-TO-DATE
+> Task :mmkvLatest:mergeArm64ReleaseJniLibFolders UP-TO-DATE
+> Task :nativelogging:configureCMakeRelWithDebInfo[arm64-v8a]
+> Task :baseline:processReleaseNavigationResources UP-TO-DATE
+> Task :mmkvlegacy:extractArm64ReleaseNativeSymbolTables UP-TO-DATE
+> Task :mmkvlegacy:mergeArm64ReleaseNativeDebugMetadata NO-SOURCE
+> Task :mmkvlegacy:desugarArm64ReleaseFileDependencies UP-TO-DATE
+> Task :mmkvlegacy:generateArm64ReleaseResources UP-TO-DATE
+> Task :baseline:parseReleaseLocalResources UP-TO-DATE
+> Task :mmkvlegacy:packageArm64ReleaseResources UP-TO-DATE
+> Task :mmkvLatest:mergeArm64ReleaseNativeLibs UP-TO-DATE
+> Task :mmkvLatest:stripArm64ReleaseDebugSymbols UP-TO-DATE
+> Task :mmkvLatest:extractArm64ReleaseNativeSymbolTables UP-TO-DATE
+> Task :baseline:generateReleaseRFile UP-TO-DATE
+> Task :mmkvlegacy:processArm64ReleaseNavigationResources UP-TO-DATE
+> Task :mmkvLatest:mergeArm64ReleaseNativeDebugMetadata NO-SOURCE
+> Task :baseline:javaPreCompileRelease UP-TO-DATE
+> Task :baseline:mapReleaseSourceSetPaths UP-TO-DATE
+> Task :mmkvLatest:desugarArm64ReleaseFileDependencies UP-TO-DATE
+> Task :baseline:compileReleaseNavigationResources UP-TO-DATE
+> Task :mmkvLatest:generateArm64ReleaseResources UP-TO-DATE
+> Task :mmkvlegacy:parseArm64ReleaseLocalResources UP-TO-DATE
+> Task :mmkvLatest:packageArm64ReleaseResources UP-TO-DATE
+> Task :baseline:mergeReleaseResources UP-TO-DATE
+> Task :baseline:createReleaseCompatibleScreenManifests UP-TO-DATE
+> Task :core:compileReleaseKotlin UP-TO-DATE
+> Task :mmkvlegacy:generateArm64ReleaseRFile UP-TO-DATE
+> Task :baseline:extractDeepLinksRelease UP-TO-DATE
+> Task :mmkvLatest:processArm64ReleaseNavigationResources UP-TO-DATE
+> Task :mmkvlegacy:javaPreCompileArm64Release UP-TO-DATE
+> Task :core:javaPreCompileRelease UP-TO-DATE
+> Task :baseline:desugarReleaseFileDependencies UP-TO-DATE
+> Task :core:compileReleaseJavaWithJavac NO-SOURCE
+> Task :mmkvlegacy:mapArm64ReleaseSourceSetPaths UP-TO-DATE
+> Task :core:bundleLibRuntimeToJarRelease UP-TO-DATE
+> Task :baseline:mergeReleaseStartupProfile UP-TO-DATE
+> Task :mmkvLatest:parseArm64ReleaseLocalResources UP-TO-DATE
+> Task :mmkvlegacy:compileArm64ReleaseNavigationResources UP-TO-DATE
+> Task :core:bundleLibCompileToJarRelease UP-TO-DATE
+> Task :nativelogging:buildCMakeRelWithDebInfo[arm64-v8a]
+> Task :nativelogging:mergeArm64ReleaseJniLibFolders UP-TO-DATE
+> Task :core:writeReleaseAarMetadata UP-TO-DATE
+> Task :mmkvLatest:generateArm64ReleaseRFile UP-TO-DATE
+> Task :mmkvlegacy:mergeArm64ReleaseResources UP-TO-DATE
+> Task :core:extractDeepLinksRelease UP-TO-DATE
+> Task :core:processReleaseManifest UP-TO-DATE
+> Task :core:mapReleaseSourceSetPaths UP-TO-DATE
+> Task :core:compileReleaseLibraryResources UP-TO-DATE
+> Task :core:prepareReleaseArtProfile UP-TO-DATE
+> Task :nativelogging:mergeArm64ReleaseNativeLibs UP-TO-DATE
+> Task :core:generateReleaseAssets UP-TO-DATE
+> Task :nativelogging:stripArm64ReleaseDebugSymbols UP-TO-DATE
+> Task :core:mergeReleaseAssets UP-TO-DATE
+> Task :nativelogging:extractArm64ReleaseNativeSymbolTables UP-TO-DATE
+> Task :nativelogging:mergeArm64ReleaseNativeDebugMetadata UP-TO-DATE
+> Task :baseline:compileReleaseKotlin UP-TO-DATE
+> Task :core:compressReleaseJavaRes UP-TO-DATE
+> Task :mmkvLatest:compileArm64ReleaseKotlin UP-TO-DATE
+> Task :core:createFullJarRelease UP-TO-DATE
+> Task :core:extractProguardFiles UP-TO-DATE
+> Task :mmkvLatest:mergeArm64ReleaseArtProfile UP-TO-DATE
+> Task :nativelogging:mergeArm64ReleaseArtProfile UP-TO-DATE
+> Task :baseline:compileReleaseJavaWithJavac NO-SOURCE
+> Task :mmkvLatest:javaPreCompileArm64Release UP-TO-DATE
+> Task :nativelogging:desugarArm64ReleaseFileDependencies UP-TO-DATE
+> Task :nativelogging:generateArm64ReleaseResources UP-TO-DATE
+> Task :baseline:checkReleaseAarMetadata UP-TO-DATE
+> Task :mmkvLatest:compileArm64ReleaseJavaWithJavac NO-SOURCE
+> Task :nativelogging:packageArm64ReleaseResources UP-TO-DATE
+> Task :mmkvLatest:checkArm64ReleaseAarMetadata UP-TO-DATE
+> Task :baseline:processReleaseMainManifest UP-TO-DATE
+> Task :mmkvLatest:mapArm64ReleaseSourceSetPaths UP-TO-DATE
+> Task :baseline:processReleaseManifest UP-TO-DATE
+> Task :mmkvLatest:compileArm64ReleaseNavigationResources UP-TO-DATE
+> Task :core:generateReleaseLintModel UP-TO-DATE
+> Task :nativelogging:processArm64ReleaseNavigationResources UP-TO-DATE
+> Task :mmkvLatest:mergeArm64ReleaseResources UP-TO-DATE
+> Task :baseline:processReleaseManifestForPackage UP-TO-DATE
+> Task :mmkvLatest:createArm64ReleaseCompatibleScreenManifests UP-TO-DATE
+> Task :core:prepareLintJarForPublish UP-TO-DATE
+> Task :nativelogging:parseArm64ReleaseLocalResources UP-TO-DATE
+> Task :mmkvLatest:extractDeepLinksArm64Release UP-TO-DATE
+> Task :mmkvlegacy:compileArm64ReleaseKotlin UP-TO-DATE
+> Task :core:checkReleaseAarMetadata UP-TO-DATE
+> Task :core:extractDeepLinksForAarRelease UP-TO-DATE
+> Task :baseline:processReleaseResources UP-TO-DATE
+> Task :mmkvlegacy:mergeArm64ReleaseArtProfile UP-TO-DATE
+> Task :nativelogging:generateArm64ReleaseRFile UP-TO-DATE
+> Task :mmkvLatest:processArm64ReleaseMainManifest UP-TO-DATE
+> Task :baseline:dexBuilderRelease UP-TO-DATE
+> Task :mmkvLatest:processArm64ReleaseManifest UP-TO-DATE
+> Task :mmkvLatest:processArm64ReleaseManifestForPackage UP-TO-DATE
+> Task :baseline:mergeExtDexRelease UP-TO-DATE
+> Task :mmkvlegacy:compileArm64ReleaseJavaWithJavac NO-SOURCE
+> Task :baseline:mergeDexRelease UP-TO-DATE
+> Task :baseline:mergeReleaseArtProfile UP-TO-DATE
+> Task :mmkvlegacy:checkArm64ReleaseAarMetadata UP-TO-DATE
+> Task :baseline:mergeReleaseGlobalSynthetics UP-TO-DATE
+> Task :mmkvlegacy:createArm64ReleaseCompatibleScreenManifests UP-TO-DATE
+> Task :mmkvlegacy:extractDeepLinksArm64Release UP-TO-DATE
+> Task :nativelogging:compileArm64ReleaseKotlin UP-TO-DATE
+> Task :baseline:compileReleaseArtProfile UP-TO-DATE
+> Task :baseline:generateReleaseAssets UP-TO-DATE
+> Task :mmkvLatest:processArm64ReleaseResources UP-TO-DATE
+> Task :nativelogging:javaPreCompileArm64Release UP-TO-DATE
+> Task :mmkvlegacy:processArm64ReleaseMainManifest UP-TO-DATE
+> Task :baseline:mergeReleaseAssets UP-TO-DATE
+> Task :nativelogging:compileArm64ReleaseJavaWithJavac NO-SOURCE
+> Task :nativelogging:checkArm64ReleaseAarMetadata UP-TO-DATE
+> Task :nativelogging:mapArm64ReleaseSourceSetPaths UP-TO-DATE
+> Task :mmkvlegacy:processArm64ReleaseManifest UP-TO-DATE
+> Task :baseline:compressReleaseAssets UP-TO-DATE
+> Task :mmkvlegacy:processArm64ReleaseManifestForPackage UP-TO-DATE
+> Task :nativelogging:compileArm64ReleaseNavigationResources UP-TO-DATE
+> Task :baseline:extractReleaseVersionControlInfo UP-TO-DATE
+> Task :core:extractReleaseAnnotations UP-TO-DATE
+> Task :mmkvLatest:dexBuilderArm64Release UP-TO-DATE
+> Task :nativelogging:mergeArm64ReleaseResources UP-TO-DATE
+> Task :nativelogging:createArm64ReleaseCompatibleScreenManifests UP-TO-DATE
+> Task :baseline:extractProguardFiles UP-TO-DATE
+> Task :core:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :mmkvLatest:mergeArm64ReleaseGlobalSynthetics UP-TO-DATE
+> Task :nativelogging:extractDeepLinksArm64Release UP-TO-DATE
+> Task :mmkvLatest:checkArm64ReleaseDuplicateClasses UP-TO-DATE
+> Task :nativelogging:processArm64ReleaseMainManifest UP-TO-DATE
+> Task :mmkvLatest:mergeArm64ReleaseStartupProfile UP-TO-DATE
+> Task :core:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :core:mergeReleaseJavaResource UP-TO-DATE
+> Task :nativelogging:processArm64ReleaseManifest UP-TO-DATE
+> Task :mmkvLatest:mergeExtDexArm64Release UP-TO-DATE
+> Task :mmkvlegacy:processArm64ReleaseResources UP-TO-DATE
+> Task :baseline:generateReleaseLintVitalReportModel UP-TO-DATE
+> Task :nativelogging:processArm64ReleaseManifestForPackage UP-TO-DATE
+> Task :baseline:compressReleaseJavaRes UP-TO-DATE
+> Task :baseline:mergeReleaseJavaResource UP-TO-DATE
+> Task :mmkvlegacy:dexBuilderArm64Release UP-TO-DATE
+> Task :baseline:optimizeReleaseResources UP-TO-DATE
+> Task :core:syncReleaseLibJars UP-TO-DATE
+> Task :mmkvLatest:mergeDexArm64Release UP-TO-DATE
+> Task :mmkvLatest:compileArm64ReleaseArtProfile UP-TO-DATE
+> Task :mmkvLatest:generateArm64ReleaseAssets UP-TO-DATE
+> Task :mmkvlegacy:mergeArm64ReleaseGlobalSynthetics UP-TO-DATE
+> Task :baseline:collectReleaseDependencies UP-TO-DATE
+> Task :mmkvLatest:mergeArm64ReleaseAssets UP-TO-DATE
+> Task :core:bundleReleaseLocalLintAar UP-TO-DATE
+> Task :mmkvLatest:compressArm64ReleaseAssets UP-TO-DATE
+> Task :nativelogging:processArm64ReleaseResources UP-TO-DATE
+> Task :baseline:sdkReleaseDependencyData UP-TO-DATE
+> Task :mmkvlegacy:checkArm64ReleaseDuplicateClasses UP-TO-DATE
+> Task :mmkvLatest:extractArm64ReleaseVersionControlInfo UP-TO-DATE
+> Task :baseline:validateSigningRelease UP-TO-DATE
+> Task :baseline:writeReleaseAppMetadata UP-TO-DATE
+> Task :mmkvLatest:extractProguardFiles UP-TO-DATE
+> Task :mmkvlegacy:mergeArm64ReleaseStartupProfile UP-TO-DATE
+> Task :baseline:writeReleaseSigningConfigVersions UP-TO-DATE
+> Task :baseline:preDebugBuild UP-TO-DATE
+> Task :nativelogging:dexBuilderArm64Release UP-TO-DATE
+> Task :mmkvlegacy:mergeExtDexArm64Release UP-TO-DATE
+> Task :baseline:generateDebugResources UP-TO-DATE
+> Task :nativelogging:mergeArm64ReleaseGlobalSynthetics UP-TO-DATE
+> Task :nativelogging:checkArm64ReleaseDuplicateClasses UP-TO-DATE
+> Task :core:lintVitalAnalyzeRelease UP-TO-DATE
+> Task :nativelogging:mergeArm64ReleaseStartupProfile UP-TO-DATE
+> Task :baseline:packageDebugResources UP-TO-DATE
+> Task :core:writeReleaseLintModelMetadata UP-TO-DATE
+> Task :baseline:javaPreCompileDebug UP-TO-DATE
+> Task :nativelogging:mergeExtDexArm64Release UP-TO-DATE
+> Task :mmkvlegacy:mergeDexArm64Release UP-TO-DATE
+> Task :nativelogging:mergeDexArm64Release UP-TO-DATE
+> Task :nativelogging:compileArm64ReleaseArtProfile UP-TO-DATE
+> Task :nativelogging:generateArm64ReleaseAssets UP-TO-DATE
+> Task :mmkvlegacy:compileArm64ReleaseArtProfile UP-TO-DATE
+> Task :core:generateReleaseLintVitalModel UP-TO-DATE
+> Task :mmkvlegacy:generateArm64ReleaseAssets UP-TO-DATE
+> Task :core:preDebugBuild UP-TO-DATE
+> Task :nativelogging:mergeArm64ReleaseAssets UP-TO-DATE
+> Task :core:processDebugNavigationResources UP-TO-DATE
+> Task :mmkvlegacy:mergeArm64ReleaseAssets UP-TO-DATE
+> Task :nativelogging:compressArm64ReleaseAssets UP-TO-DATE
+> Task :nativelogging:extractArm64ReleaseVersionControlInfo UP-TO-DATE
+> Task :nativelogging:extractProguardFiles UP-TO-DATE
+> Task :mmkvlegacy:compressArm64ReleaseAssets UP-TO-DATE
+> Task :mmkvlegacy:extractArm64ReleaseVersionControlInfo UP-TO-DATE
+> Task :core:generateDebugResources UP-TO-DATE
+> Task :mmkvlegacy:extractProguardFiles UP-TO-DATE
+> Task :core:packageDebugResources UP-TO-DATE
+> Task :core:parseDebugLocalResources UP-TO-DATE
+> Task :core:generateDebugRFile UP-TO-DATE
+> Task :mmkvLatest:generateArm64ReleaseLintVitalReportModel
+> Task :baseline:lintVitalAnalyzeRelease UP-TO-DATE
+> Task :baseline:lintVitalReportRelease SKIPPED
+> Task :baseline:lintVitalRelease SKIPPED
+> Task :baseline:packageRelease UP-TO-DATE
+> Task :nativelogging:generateArm64ReleaseLintVitalReportModel
+> Task :mmkvlegacy:generateArm64ReleaseLintVitalReportModel
+> Task :baseline:createReleaseApkListingFileRedirect UP-TO-DATE
+> Task :baseline:assembleRelease UP-TO-DATE
+> Task :baseline:processDebugNavigationResources UP-TO-DATE
+> Task :core:compileDebugKotlin UP-TO-DATE
+> Task :baseline:parseDebugLocalResources UP-TO-DATE
+> Task :core:javaPreCompileDebug UP-TO-DATE
+> Task :mmkvLatest:compressArm64ReleaseJavaRes UP-TO-DATE
+> Task :baseline:generateDebugRFile UP-TO-DATE
+> Task :core:compileDebugJavaWithJavac NO-SOURCE
+> Task :mmkvLatest:mergeArm64ReleaseJavaResource UP-TO-DATE
+> Task :core:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :baseline:mapDebugSourceSetPaths UP-TO-DATE
+> Task :mmkvlegacy:compressArm64ReleaseJavaRes UP-TO-DATE
+> Task :core:writeDebugAarMetadata UP-TO-DATE
+> Task :mmkvLatest:optimizeArm64ReleaseResources UP-TO-DATE
+> Task :core:extractDeepLinksDebug UP-TO-DATE
+> Task :mmkvlegacy:mergeArm64ReleaseJavaResource UP-TO-DATE
+> Task :mmkvLatest:collectArm64ReleaseDependencies UP-TO-DATE
+> Task :nativelogging:compressArm64ReleaseJavaRes UP-TO-DATE
+> Task :mmkvlegacy:optimizeArm64ReleaseResources UP-TO-DATE
+> Task :baseline:compileDebugKotlin UP-TO-DATE
+> Task :mmkvLatest:sdkArm64ReleaseDependencyData UP-TO-DATE
+> Task :baseline:compileDebugJavaWithJavac NO-SOURCE
+> Task :mmkvLatest:validateSigningArm64Release UP-TO-DATE
+> Task :nativelogging:mergeArm64ReleaseJavaResource UP-TO-DATE
+> Task :baseline:checkDebugAarMetadata UP-TO-DATE
+> Task :mmkvLatest:writeArm64ReleaseAppMetadata UP-TO-DATE
+> Task :core:processDebugManifest UP-TO-DATE
+> Task :mmkvlegacy:collectArm64ReleaseDependencies UP-TO-DATE
+> Task :nativelogging:optimizeArm64ReleaseResources UP-TO-DATE
+> Task :baseline:compileDebugNavigationResources UP-TO-DATE
+> Task :mmkvLatest:writeArm64ReleaseSigningConfigVersions UP-TO-DATE
+> Task :mmkvLatest:preX8664ReleaseBuild UP-TO-DATE
+> Task :core:mapDebugSourceSetPaths UP-TO-DATE
+> Task :nativelogging:collectArm64ReleaseDependencies UP-TO-DATE
+> Task :mmkvlegacy:sdkArm64ReleaseDependencyData UP-TO-DATE
+> Task :mmkvLatest:mergeX8664ReleaseJniLibFolders UP-TO-DATE
+> Task :core:compileDebugLibraryResources UP-TO-DATE
+> Task :mmkvlegacy:validateSigningArm64Release UP-TO-DATE
+> Task :core:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :nativelogging:sdkArm64ReleaseDependencyData UP-TO-DATE
+> Task :mmkvlegacy:writeArm64ReleaseAppMetadata UP-TO-DATE
+> Task :core:compressDebugJavaRes UP-TO-DATE
+> Task :nativelogging:validateSigningArm64Release UP-TO-DATE
+> Task :core:preDebugUnitTestBuild UP-TO-DATE
+> Task :mmkvLatest:mergeX8664ReleaseNativeLibs UP-TO-DATE
+> Task :baseline:mergeDebugResources UP-TO-DATE
+> Task :nativelogging:writeArm64ReleaseAppMetadata UP-TO-DATE
+> Task :mmkvlegacy:writeArm64ReleaseSigningConfigVersions UP-TO-DATE
+> Task :mmkvlegacy:preX8664ReleaseBuild UP-TO-DATE
+> Task :mmkvLatest:stripX8664ReleaseDebugSymbols UP-TO-DATE
+> Task :mmkvlegacy:mergeX8664ReleaseJniLibFolders UP-TO-DATE
+> Task :mmkvLatest:extractX8664ReleaseNativeSymbolTables UP-TO-DATE
+> Task :mmkvLatest:mergeX8664ReleaseNativeDebugMetadata NO-SOURCE
+> Task :baseline:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :nativelogging:writeArm64ReleaseSigningConfigVersions UP-TO-DATE
+> Task :nativelogging:preX8664ReleaseBuild UP-TO-DATE
+> Task :baseline:extractDeepLinksDebug UP-TO-DATE
+> Task :mmkvLatest:checkX8664ReleaseDuplicateClasses UP-TO-DATE
+> Task :mmkvlegacy:mergeX8664ReleaseNativeLibs UP-TO-DATE
+> Task :mmkvLatest:generateX8664ReleaseResources UP-TO-DATE
+> Task :core:generateDebugUnitTestStubRFile UP-TO-DATE
+> Task :mmkvLatest:packageX8664ReleaseResources UP-TO-DATE
+> Task :baseline:processDebugMainManifest UP-TO-DATE
+> Task :mmkvLatest:processX8664ReleaseNavigationResources UP-TO-DATE
+> Task :baseline:processDebugManifest UP-TO-DATE
+> Task :mmkvLatest:parseX8664ReleaseLocalResources UP-TO-DATE
+> Task :mmkvlegacy:stripX8664ReleaseDebugSymbols UP-TO-DATE
+> Task :baseline:processDebugManifestForPackage UP-TO-DATE
+> Task :mmkvlegacy:extractX8664ReleaseNativeSymbolTables UP-TO-DATE
+> Task :mmkvlegacy:mergeX8664ReleaseNativeDebugMetadata NO-SOURCE
+> Task :mmkvLatest:generateX8664ReleaseRFile UP-TO-DATE
+> Task :mmkvlegacy:checkX8664ReleaseDuplicateClasses UP-TO-DATE
+> Task :mmkvlegacy:generateX8664ReleaseResources UP-TO-DATE
+> Task :baseline:processDebugResources UP-TO-DATE
+> Task :core:compileDebugUnitTestKotlin UP-TO-DATE
+> Task :nativelogging:configureCMakeRelWithDebInfo[x86_64]
+> Task :core:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :baseline:bundleDebugClassesToRuntimeJar UP-TO-DATE
+> Task :mmkvlegacy:packageX8664ReleaseResources UP-TO-DATE
+> Task :mmkvlegacy:processX8664ReleaseNavigationResources UP-TO-DATE
+> Task :core:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :mmkvlegacy:parseX8664ReleaseLocalResources UP-TO-DATE
+> Task :core:compressDebugUnitTestJavaRes UP-TO-DATE
+> Task :mmkvLatest:compileX8664ReleaseKotlin UP-TO-DATE
+> Task :baseline:bundleDebugClassesToCompileJar UP-TO-DATE
+> Task :baseline:preDebugUnitTestBuild UP-TO-DATE
+> Task :mmkvLatest:javaPreCompileX8664Release UP-TO-DATE
+> Task :core:extractDebugUnitTestJavaRes UP-TO-DATE
+> Task :mmkvlegacy:generateX8664ReleaseRFile UP-TO-DATE
+> Task :mmkvLatest:compileX8664ReleaseJavaWithJavac NO-SOURCE
+> Task :mmkvLatest:checkX8664ReleaseAarMetadata UP-TO-DATE
+> Task :baseline:compileDebugUnitTestKotlin NO-SOURCE
+> Task :mmkvLatest:mapX8664ReleaseSourceSetPaths UP-TO-DATE
+> Task :baseline:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :mmkvLatest:compileX8664ReleaseNavigationResources UP-TO-DATE
+> Task :baseline:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :baseline:compressDebugJavaRes UP-TO-DATE
+> Task :core:testDebugUnitTest UP-TO-DATE
+> Task :core:test UP-TO-DATE
+> Task :baseline:compressDebugUnitTestJavaRes NO-SOURCE
+> Task :baseline:extractDebugUnitTestJavaRes UP-TO-DATE
+> Task :mmkvLatest:mergeX8664ReleaseResources UP-TO-DATE
+> Task :mmkvlegacy:compileX8664ReleaseKotlin UP-TO-DATE
+> Task :core:checkDebugAarMetadata UP-TO-DATE
+> Task :mmkvlegacy:javaPreCompileX8664Release UP-TO-DATE
+> Task :baseline:testDebugUnitTest NO-SOURCE
+> Task :baseline:test UP-TO-DATE
+> Task :core:extractDebugAnnotations UP-TO-DATE
+> Task :core:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :core:generateDebugAssets UP-TO-DATE
+> Task :baseline:preDebugAndroidTestBuild SKIPPED
+> Task :mmkvlegacy:compileX8664ReleaseJavaWithJavac NO-SOURCE
+> Task :core:mergeDebugAssets UP-TO-DATE
+> Task :mmkvlegacy:checkX8664ReleaseAarMetadata UP-TO-DATE
+> Task :nativelogging:buildCMakeRelWithDebInfo[x86_64]
+> Task :core:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :mmkvLatest:createX8664ReleaseCompatibleScreenManifests
+> Task :core:mergeDebugConsumerProguardFiles UP-TO-DATE
+> Task :core:prepareDebugArtProfile UP-TO-DATE
+> Task :mmkvlegacy:mapX8664ReleaseSourceSetPaths UP-TO-DATE
+> Task :nativelogging:mergeX8664ReleaseJniLibFolders UP-TO-DATE
+> Task :mmkvLatest:extractDeepLinksX8664Release UP-TO-DATE
+> Task :core:mergeDebugJavaResource UP-TO-DATE
+> Task :mmkvlegacy:compileX8664ReleaseNavigationResources UP-TO-DATE
+> Task :core:syncDebugLibJars UP-TO-DATE
+> Task :nativelogging:mergeX8664ReleaseNativeLibs UP-TO-DATE
+> Task :nativelogging:stripX8664ReleaseDebugSymbols UP-TO-DATE
+> Task :core:bundleDebugLocalLintAar UP-TO-DATE
+> Task :mmkvlegacy:mergeX8664ReleaseResources UP-TO-DATE
+> Task :nativelogging:extractX8664ReleaseNativeSymbolTables UP-TO-DATE
+> Task :core:createFullJarDebug UP-TO-DATE
+> Task :mmkvlegacy:createX8664ReleaseCompatibleScreenManifests
+> Task :nativelogging:mergeX8664ReleaseNativeDebugMetadata UP-TO-DATE
+> Task :core:writeDebugLintModelMetadata UP-TO-DATE
+> Task :nativelogging:checkX8664ReleaseDuplicateClasses UP-TO-DATE
+> Task :nativelogging:generateX8664ReleaseResources UP-TO-DATE
+> Task :mmkvlegacy:extractDeepLinksX8664Release UP-TO-DATE
+> Task :core:generateDebugLintModel UP-TO-DATE
+> Task :core:preDebugAndroidTestBuild UP-TO-DATE
+> Task :baseline:generateDebugAndroidTestLintModel UP-TO-DATE
+> Task :nativelogging:packageX8664ReleaseResources UP-TO-DATE
+> Task :mmkvLatest:processX8664ReleaseMainManifest
+> Task :nativelogging:processX8664ReleaseNavigationResources UP-TO-DATE
+> Task :baseline:generateDebugLintReportModel UP-TO-DATE
+> Task :core:generateDebugAndroidTestLintModel UP-TO-DATE
+> Task :nativelogging:parseX8664ReleaseLocalResources UP-TO-DATE
+> Task :core:generateDebugUnitTestLintModel UP-TO-DATE
+> Task :mmkvLatest:processX8664ReleaseManifest
+> Task :nativelogging:generateX8664ReleaseRFile UP-TO-DATE
+> Task :baseline:generateDebugUnitTestLintModel UP-TO-DATE
+> Task :core:generateDebugLintReportModel UP-TO-DATE
+> Task :mmkvLatest:desugarX8664ReleaseFileDependencies UP-TO-DATE
+> Task :mmkvLatest:mergeX8664ReleaseStartupProfile UP-TO-DATE
+> Task :mmkvLatest:mergeExtDexX8664Release UP-TO-DATE
+> Task :mmkvlegacy:processX8664ReleaseMainManifest
+> Task :nativelogging:compileX8664ReleaseKotlin UP-TO-DATE
+> Task :mmkvLatest:mergeX8664ReleaseArtProfile UP-TO-DATE
+> Task :mmkvLatest:generateX8664ReleaseAssets UP-TO-DATE
+> Task :nativelogging:javaPreCompileX8664Release UP-TO-DATE
+> Task :nativelogging:compileX8664ReleaseJavaWithJavac NO-SOURCE
+> Task :mmkvLatest:mergeX8664ReleaseAssets UP-TO-DATE
+> Task :mmkvLatest:compressX8664ReleaseAssets UP-TO-DATE
+> Task :mmkvLatest:extractX8664ReleaseVersionControlInfo UP-TO-DATE
+> Task :mmkvlegacy:processX8664ReleaseManifest
+> Task :nativelogging:checkX8664ReleaseAarMetadata UP-TO-DATE
+> Task :mmkvLatest:generateX8664ReleaseLintVitalReportModel
+> Task :mmkvLatest:compressX8664ReleaseJavaRes UP-TO-DATE
+> Task :nativelogging:mapX8664ReleaseSourceSetPaths UP-TO-DATE
+> Task :nativelogging:compileX8664ReleaseNavigationResources UP-TO-DATE
+> Task :mmkvlegacy:desugarX8664ReleaseFileDependencies UP-TO-DATE
+> Task :nativelogging:mergeX8664ReleaseResources UP-TO-DATE
+> Task :mmkvLatest:mergeX8664ReleaseJavaResource UP-TO-DATE
+> Task :mmkvlegacy:mergeX8664ReleaseStartupProfile UP-TO-DATE
+> Task :nativelogging:createX8664ReleaseCompatibleScreenManifests
+> Task :nativelogging:extractDeepLinksX8664Release UP-TO-DATE
+> Task :mmkvLatest:collectX8664ReleaseDependencies UP-TO-DATE
+> Task :mmkvlegacy:mergeExtDexX8664Release UP-TO-DATE
+> Task :mmkvLatest:sdkX8664ReleaseDependencyData UP-TO-DATE
+> Task :mmkvlegacy:mergeX8664ReleaseArtProfile UP-TO-DATE
+> Task :mmkvLatest:validateSigningX8664Release UP-TO-DATE
+> Task :mmkvlegacy:generateX8664ReleaseAssets UP-TO-DATE
+> Task :mmkvlegacy:mergeX8664ReleaseAssets UP-TO-DATE
+> Task :mmkvlegacy:compressX8664ReleaseAssets UP-TO-DATE
+> Task :mmkvlegacy:extractX8664ReleaseVersionControlInfo UP-TO-DATE
+> Task :mmkvLatest:processX8664ReleaseManifestForPackage
+> Task :mmkvlegacy:generateX8664ReleaseLintVitalReportModel
+> Task :mmkvlegacy:compressX8664ReleaseJavaRes UP-TO-DATE
+> Task :mmkvlegacy:mergeX8664ReleaseJavaResource UP-TO-DATE
+> Task :nativelogging:processX8664ReleaseMainManifest
+> Task :mmkvLatest:writeX8664ReleaseAppMetadata UP-TO-DATE
+> Task :mmkvLatest:writeX8664ReleaseSigningConfigVersions UP-TO-DATE
+> Task :mmkvLatest:preArm64DebugBuild UP-TO-DATE
+> Task :mmkvlegacy:collectX8664ReleaseDependencies UP-TO-DATE
+> Task :mmkvlegacy:sdkX8664ReleaseDependencyData UP-TO-DATE
+> Task :mmkvLatest:generateArm64DebugResources UP-TO-DATE
+> Task :mmkvlegacy:validateSigningX8664Release UP-TO-DATE
+> Task :mmkvLatest:packageArm64DebugResources UP-TO-DATE
+> Task :mmkvlegacy:processX8664ReleaseManifestForPackage
+> Task :nativelogging:processX8664ReleaseManifest
+> Task :mmkvLatest:processArm64DebugNavigationResources UP-TO-DATE
+> Task :mmkvLatest:parseArm64DebugLocalResources UP-TO-DATE
+> Task :mmkvLatest:generateArm64DebugRFile UP-TO-DATE
+> Task :nativelogging:desugarX8664ReleaseFileDependencies UP-TO-DATE
+> Task :nativelogging:mergeX8664ReleaseStartupProfile UP-TO-DATE
+> Task :mmkvlegacy:writeX8664ReleaseAppMetadata UP-TO-DATE
+> Task :mmkvlegacy:writeX8664ReleaseSigningConfigVersions UP-TO-DATE
+> Task :mmkvlegacy:preArm64DebugBuild UP-TO-DATE
+> Task :mmkvlegacy:generateArm64DebugResources UP-TO-DATE
+> Task :nativelogging:mergeExtDexX8664Release UP-TO-DATE
+> Task :mmkvlegacy:packageArm64DebugResources UP-TO-DATE
+> Task :mmkvLatest:compileArm64DebugKotlin UP-TO-DATE
+> Task :nativelogging:mergeX8664ReleaseArtProfile UP-TO-DATE
+> Task :nativelogging:generateX8664ReleaseAssets UP-TO-DATE
+> Task :mmkvLatest:javaPreCompileArm64Debug UP-TO-DATE
+> Task :mmkvlegacy:processArm64DebugNavigationResources UP-TO-DATE
+> Task :nativelogging:mergeX8664ReleaseAssets UP-TO-DATE
+> Task :nativelogging:compressX8664ReleaseAssets UP-TO-DATE
+> Task :mmkvLatest:compileArm64DebugJavaWithJavac NO-SOURCE
+> Task :mmkvlegacy:parseArm64DebugLocalResources UP-TO-DATE
+> Task :nativelogging:extractX8664ReleaseVersionControlInfo UP-TO-DATE
+> Task :mmkvLatest:checkArm64DebugAarMetadata UP-TO-DATE
+> Task :mmkvLatest:mapArm64DebugSourceSetPaths UP-TO-DATE
+> Task :mmkvlegacy:generateArm64DebugRFile UP-TO-DATE
+> Task :mmkvLatest:compileArm64DebugNavigationResources UP-TO-DATE
+> Task :mmkvLatest:mergeArm64DebugResources UP-TO-DATE
+> Task :mmkvLatest:createArm64DebugCompatibleScreenManifests UP-TO-DATE
+> Task :mmkvLatest:extractDeepLinksArm64Debug UP-TO-DATE
+> Task :mmkvLatest:processArm64DebugMainManifest UP-TO-DATE
+> Task :mmkvLatest:processArm64DebugManifest UP-TO-DATE
+> Task :mmkvLatest:processArm64DebugManifestForPackage UP-TO-DATE
+> Task :mmkvlegacy:compileArm64DebugKotlin UP-TO-DATE
+> Task :mmkvLatest:processArm64DebugResources UP-TO-DATE
+> Task :mmkvLatest:bundleArm64DebugClassesToRuntimeJar UP-TO-DATE
+> Task :mmkvlegacy:javaPreCompileArm64Debug UP-TO-DATE
+> Task :nativelogging:generateX8664ReleaseLintVitalReportModel
+> Task :mmkvlegacy:compileArm64DebugJavaWithJavac NO-SOURCE
+> Task :mmkvLatest:bundleArm64DebugClassesToCompileJar UP-TO-DATE
+> Task :mmkvLatest:preArm64DebugUnitTestBuild UP-TO-DATE
+> Task :nativelogging:compressX8664ReleaseJavaRes UP-TO-DATE
+> Task :mmkvLatest:compileArm64DebugUnitTestKotlin NO-SOURCE
+> Task :nativelogging:mergeX8664ReleaseJavaResource UP-TO-DATE
+> Task :nativelogging:collectX8664ReleaseDependencies UP-TO-DATE
+> Task :mmkvLatest:javaPreCompileArm64DebugUnitTest UP-TO-DATE
+> Task :nativelogging:sdkX8664ReleaseDependencyData UP-TO-DATE
+> Task :mmkvlegacy:checkArm64DebugAarMetadata UP-TO-DATE
+> Task :nativelogging:validateSigningX8664Release UP-TO-DATE
+> Task :nativelogging:writeX8664ReleaseAppMetadata UP-TO-DATE
+> Task :nativelogging:writeX8664ReleaseSigningConfigVersions UP-TO-DATE
+> Task :nativelogging:preArm64DebugBuild UP-TO-DATE
+> Task :mmkvLatest:compileArm64DebugUnitTestJavaWithJavac NO-SOURCE
+> Task :nativelogging:generateArm64DebugResources UP-TO-DATE
+> Task :mmkvlegacy:mapArm64DebugSourceSetPaths UP-TO-DATE
+> Task :mmkvlegacy:compileArm64DebugNavigationResources UP-TO-DATE
+> Task :nativelogging:packageArm64DebugResources UP-TO-DATE
+> Task :mmkvLatest:compressArm64DebugJavaRes UP-TO-DATE
+> Task :mmkvLatest:compressArm64DebugUnitTestJavaRes NO-SOURCE
+> Task :mmkvLatest:extractArm64DebugUnitTestJavaRes UP-TO-DATE
+> Task :mmkvLatest:testArm64DebugUnitTest NO-SOURCE
+> Task :mmkvLatest:preX8664DebugBuild UP-TO-DATE
+> Task :mmkvLatest:generateX8664DebugResources UP-TO-DATE
+> Task :mmkvlegacy:mergeArm64DebugResources UP-TO-DATE
+> Task :mmkvLatest:packageX8664DebugResources UP-TO-DATE
+> Task :mmkvlegacy:createArm64DebugCompatibleScreenManifests UP-TO-DATE
+> Task :nativelogging:processArm64DebugNavigationResources UP-TO-DATE
+> Task :mmkvlegacy:extractDeepLinksArm64Debug UP-TO-DATE
+> Task :mmkvLatest:processX8664DebugNavigationResources UP-TO-DATE
+> Task :nativelogging:parseArm64DebugLocalResources UP-TO-DATE
+> Task :nativelogging:generateArm64DebugRFile UP-TO-DATE
+> Task :mmkvlegacy:processArm64DebugMainManifest UP-TO-DATE
+> Task :mmkvlegacy:processArm64DebugManifest UP-TO-DATE
+> Task :mmkvlegacy:processArm64DebugManifestForPackage UP-TO-DATE
+> Task :mmkvLatest:parseX8664DebugLocalResources UP-TO-DATE
+> Task :mmkvLatest:generateX8664DebugRFile UP-TO-DATE
+> Task :mmkvlegacy:processArm64DebugResources UP-TO-DATE
+> Task :mmkvlegacy:bundleArm64DebugClassesToRuntimeJar UP-TO-DATE
+> Task :mmkvlegacy:bundleArm64DebugClassesToCompileJar UP-TO-DATE
+> Task :mmkvlegacy:preArm64DebugUnitTestBuild UP-TO-DATE
+> Task :mmkvLatest:compileX8664DebugKotlin UP-TO-DATE
+> Task :nativelogging:compileArm64DebugKotlin UP-TO-DATE
+> Task :mmkvLatest:javaPreCompileX8664Debug UP-TO-DATE
+> Task :mmkvLatest:compileX8664DebugJavaWithJavac NO-SOURCE
+> Task :nativelogging:javaPreCompileArm64Debug UP-TO-DATE
+> Task :mmkvLatest:checkX8664DebugAarMetadata UP-TO-DATE
+> Task :nativelogging:compileArm64DebugJavaWithJavac NO-SOURCE
+> Task :mmkvLatest:mapX8664DebugSourceSetPaths UP-TO-DATE
+> Task :nativelogging:checkArm64DebugAarMetadata UP-TO-DATE
+> Task :mmkvLatest:compileX8664DebugNavigationResources UP-TO-DATE
+> Task :nativelogging:mapArm64DebugSourceSetPaths UP-TO-DATE
+> Task :mmkvlegacy:compileArm64DebugUnitTestKotlin NO-SOURCE
+> Task :nativelogging:compileArm64DebugNavigationResources UP-TO-DATE
+> Task :nativelogging:mergeArm64DebugResources UP-TO-DATE
+> Task :mmkvlegacy:javaPreCompileArm64DebugUnitTest UP-TO-DATE
+> Task :nativelogging:createArm64DebugCompatibleScreenManifests UP-TO-DATE
+> Task :mmkvlegacy:compileArm64DebugUnitTestJavaWithJavac NO-SOURCE
+> Task :mmkvLatest:mergeX8664DebugResources UP-TO-DATE
+> Task :nativelogging:extractDeepLinksArm64Debug UP-TO-DATE
+> Task :mmkvlegacy:compressArm64DebugJavaRes UP-TO-DATE
+> Task :nativelogging:processArm64DebugMainManifest UP-TO-DATE
+> Task :mmkvlegacy:compressArm64DebugUnitTestJavaRes NO-SOURCE
+> Task :mmkvLatest:createX8664DebugCompatibleScreenManifests
+> Task :mmkvLatest:extractDeepLinksX8664Debug UP-TO-DATE
+> Task :nativelogging:processArm64DebugManifest UP-TO-DATE
+> Task :nativelogging:processArm64DebugManifestForPackage UP-TO-DATE
+> Task :mmkvlegacy:extractArm64DebugUnitTestJavaRes UP-TO-DATE
+> Task :nativelogging:processArm64DebugResources UP-TO-DATE
+> Task :mmkvlegacy:testArm64DebugUnitTest NO-SOURCE
+> Task :mmkvlegacy:preX8664DebugBuild UP-TO-DATE
+> Task :mmkvlegacy:generateX8664DebugResources UP-TO-DATE
+> Task :mmkvlegacy:packageX8664DebugResources UP-TO-DATE
+> Task :nativelogging:bundleArm64DebugClassesToRuntimeJar UP-TO-DATE
+> Task :nativelogging:bundleArm64DebugClassesToCompileJar UP-TO-DATE
+> Task :nativelogging:preArm64DebugUnitTestBuild UP-TO-DATE
+> Task :mmkvlegacy:processX8664DebugNavigationResources UP-TO-DATE
+> Task :nativelogging:compileArm64DebugUnitTestKotlin NO-SOURCE
+> Task :mmkvlegacy:parseX8664DebugLocalResources UP-TO-DATE
+> Task :nativelogging:javaPreCompileArm64DebugUnitTest UP-TO-DATE
+> Task :mmkvlegacy:generateX8664DebugRFile UP-TO-DATE
+> Task :nativelogging:compileArm64DebugUnitTestJavaWithJavac NO-SOURCE
+> Task :nativelogging:compressArm64DebugJavaRes UP-TO-DATE
+> Task :nativelogging:compressArm64DebugUnitTestJavaRes NO-SOURCE
+> Task :mmkvlegacy:compileX8664DebugKotlin UP-TO-DATE
+> Task :mmkvlegacy:javaPreCompileX8664Debug UP-TO-DATE
+> Task :nativelogging:extractArm64DebugUnitTestJavaRes UP-TO-DATE
+> Task :mmkvlegacy:compileX8664DebugJavaWithJavac NO-SOURCE
+> Task :mmkvlegacy:checkX8664DebugAarMetadata UP-TO-DATE
+> Task :mmkvlegacy:mapX8664DebugSourceSetPaths UP-TO-DATE
+> Task :mmkvlegacy:compileX8664DebugNavigationResources UP-TO-DATE
+> Task :nativelogging:testArm64DebugUnitTest NO-SOURCE
+> Task :nativelogging:preX8664DebugBuild UP-TO-DATE
+> Task :mmkvlegacy:mergeX8664DebugResources UP-TO-DATE
+> Task :nativelogging:generateX8664DebugResources UP-TO-DATE
+> Task :mmkvLatest:processX8664DebugMainManifest
+> Task :mmkvlegacy:createX8664DebugCompatibleScreenManifests
+> Task :mmkvlegacy:extractDeepLinksX8664Debug UP-TO-DATE
+> Task :nativelogging:packageX8664DebugResources UP-TO-DATE
+> Task :nativelogging:processX8664DebugNavigationResources UP-TO-DATE
+> Task :nativelogging:parseX8664DebugLocalResources UP-TO-DATE
+> Task :nativelogging:generateX8664DebugRFile UP-TO-DATE
+> Task :nativelogging:compileX8664DebugKotlin UP-TO-DATE
+> Task :mmkvLatest:processX8664DebugManifest
+> Task :mmkvLatest:preX8664DebugUnitTestBuild UP-TO-DATE
+> Task :mmkvLatest:javaPreCompileX8664DebugUnitTest UP-TO-DATE
+> Task :mmkvLatest:compressX8664DebugJavaRes UP-TO-DATE
+> Task :mmkvlegacy:processX8664DebugMainManifest
+> Task :mmkvLatest:preArm64DebugAndroidTestBuild SKIPPED
+> Task :mmkvlegacy:processX8664DebugManifest
+> Task :mmkvlegacy:processX8664DebugManifestForPackage
+> Task :mmkvLatest:generateArm64DebugAndroidTestLintModel
+> Task :mmkvlegacy:preX8664DebugUnitTestBuild UP-TO-DATE
+> Task :mmkvLatest:processX8664DebugManifestForPackage
+> Task :mmkvlegacy:javaPreCompileX8664DebugUnitTest UP-TO-DATE
+> Task :mmkvlegacy:compressX8664DebugJavaRes UP-TO-DATE
+> Task :mmkvlegacy:preArm64DebugAndroidTestBuild SKIPPED
+> Task :mmkvlegacy:generateArm64DebugAndroidTestLintModel
+> Task :mmkvlegacy:generateArm64DebugLintReportModel
+> Task :nativelogging:javaPreCompileX8664Debug UP-TO-DATE
+> Task :nativelogging:compileX8664DebugJavaWithJavac NO-SOURCE
+> Task :nativelogging:checkX8664DebugAarMetadata UP-TO-DATE
+> Task :nativelogging:mapX8664DebugSourceSetPaths UP-TO-DATE
+> Task :nativelogging:compileX8664DebugNavigationResources UP-TO-DATE
+> Task :nativelogging:mergeX8664DebugResources UP-TO-DATE
+> Task :nativelogging:createX8664DebugCompatibleScreenManifests
+> Task :nativelogging:extractDeepLinksX8664Debug UP-TO-DATE
+> Task :nativelogging:processX8664DebugMainManifest
+> Task :mmkvlegacy:generateArm64DebugUnitTestLintModel
+> Task :nativelogging:processX8664DebugManifest
+> Task :nativelogging:processX8664ReleaseManifestForPackage
+> Task :nativelogging:processX8664DebugManifestForPackage
+> Task :mmkvLatest:generateArm64DebugLintReportModel
+> Task :nativelogging:preX8664DebugUnitTestBuild UP-TO-DATE
+> Task :nativelogging:javaPreCompileX8664DebugUnitTest UP-TO-DATE
+> Task :nativelogging:compressX8664DebugJavaRes UP-TO-DATE
+> Task :mmkvLatest:generateArm64DebugUnitTestLintModel
+> Task :nativelogging:preArm64DebugAndroidTestBuild SKIPPED
+> Task :mmkvlegacy:processX8664DebugResources
+> Task :mmkvlegacy:bundleX8664DebugClassesToRuntimeJar UP-TO-DATE
+> Task :mmkvlegacy:bundleX8664DebugClassesToCompileJar UP-TO-DATE
+> Task :mmkvlegacy:compileX8664DebugUnitTestKotlin NO-SOURCE
+> Task :mmkvlegacy:compileX8664DebugUnitTestJavaWithJavac NO-SOURCE
+> Task :mmkvlegacy:compressX8664DebugUnitTestJavaRes NO-SOURCE
+> Task :mmkvlegacy:extractX8664DebugUnitTestJavaRes UP-TO-DATE
+> Task :mmkvlegacy:testX8664DebugUnitTest NO-SOURCE
+> Task :mmkvlegacy:test UP-TO-DATE
+> Task :nativelogging:generateArm64DebugAndroidTestLintModel
+> Task :nativelogging:generateArm64DebugLintReportModel
+> Task :nativelogging:generateArm64DebugUnitTestLintModel
+> Task :mmkvLatest:processX8664ReleaseResources
+> Task :mmkvLatest:dexBuilderX8664Release UP-TO-DATE
+> Task :mmkvLatest:mergeDexX8664Release UP-TO-DATE
+> Task :mmkvLatest:mergeX8664ReleaseGlobalSynthetics UP-TO-DATE
+> Task :mmkvLatest:compileX8664ReleaseArtProfile UP-TO-DATE
+> Task :mmkvlegacy:processX8664ReleaseResources
+> Task :mmkvlegacy:dexBuilderX8664Release UP-TO-DATE
+> Task :mmkvlegacy:mergeDexX8664Release UP-TO-DATE
+> Task :nativelogging:processX8664DebugResources
+> Task :mmkvlegacy:mergeX8664ReleaseGlobalSynthetics UP-TO-DATE
+> Task :mmkvlegacy:compileX8664ReleaseArtProfile UP-TO-DATE
+> Task :nativelogging:bundleX8664DebugClassesToRuntimeJar UP-TO-DATE
+> Task :nativelogging:bundleX8664DebugClassesToCompileJar UP-TO-DATE
+> Task :nativelogging:compileX8664DebugUnitTestKotlin NO-SOURCE
+> Task :nativelogging:compileX8664DebugUnitTestJavaWithJavac NO-SOURCE
+> Task :nativelogging:compressX8664DebugUnitTestJavaRes NO-SOURCE
+> Task :nativelogging:extractX8664DebugUnitTestJavaRes UP-TO-DATE
+> Task :nativelogging:testX8664DebugUnitTest NO-SOURCE
+> Task :nativelogging:test UP-TO-DATE
+> Task :mmkvLatest:optimizeX8664ReleaseResources
+> Task :mmkvLatest:processX8664DebugResources
+> Task :nativelogging:processX8664ReleaseResources
+> Task :mmkvLatest:bundleX8664DebugClassesToRuntimeJar UP-TO-DATE
+> Task :mmkvLatest:bundleX8664DebugClassesToCompileJar UP-TO-DATE
+> Task :nativelogging:dexBuilderX8664Release UP-TO-DATE
+> Task :mmkvlegacy:optimizeX8664ReleaseResources
+> Task :mmkvLatest:compileX8664DebugUnitTestKotlin NO-SOURCE
+> Task :nativelogging:mergeDexX8664Release UP-TO-DATE
+> Task :mmkvLatest:compileX8664DebugUnitTestJavaWithJavac NO-SOURCE
+> Task :nativelogging:mergeX8664ReleaseGlobalSynthetics UP-TO-DATE
+> Task :mmkvLatest:compressX8664DebugUnitTestJavaRes NO-SOURCE
+> Task :nativelogging:compileX8664ReleaseArtProfile UP-TO-DATE
+> Task :mmkvLatest:extractX8664DebugUnitTestJavaRes UP-TO-DATE
+> Task :mmkvLatest:testX8664DebugUnitTest NO-SOURCE
+> Task :mmkvLatest:test UP-TO-DATE
+> Task :nativelogging:optimizeX8664ReleaseResources
+> Task :nativelogging:lintVitalAnalyzeArm64Release
+> Task :mmkvlegacy:lintVitalAnalyzeArm64Release
+> Task :mmkvLatest:lintVitalAnalyzeArm64Release
+> Task :mmkvlegacy:lintVitalReportArm64Release SKIPPED
+> Task :nativelogging:lintVitalReportArm64Release SKIPPED
+> Task :mmkvlegacy:lintVitalArm64Release SKIPPED
+> Task :nativelogging:lintVitalArm64Release SKIPPED
+> Task :nativelogging:packageArm64Release UP-TO-DATE
+> Task :core:lintAnalyzeDebug UP-TO-DATE
+> Task :mmkvlegacy:packageArm64Release UP-TO-DATE
+> Task :mmkvLatest:lintVitalReportArm64Release SKIPPED
+> Task :nativelogging:createArm64ReleaseApkListingFileRedirect UP-TO-DATE
+> Task :nativelogging:assembleArm64Release UP-TO-DATE
+> Task :mmkvLatest:lintVitalArm64Release SKIPPED
+> Task :mmkvlegacy:createArm64ReleaseApkListingFileRedirect UP-TO-DATE
+> Task :mmkvlegacy:assembleArm64Release UP-TO-DATE
+> Task :baseline:lintAnalyzeDebugAndroidTest UP-TO-DATE
+> Task :mmkvLatest:packageArm64Release UP-TO-DATE
+> Task :mmkvLatest:createArm64ReleaseApkListingFileRedirect UP-TO-DATE
+> Task :mmkvLatest:assembleArm64Release UP-TO-DATE
+> Task :mmkvlegacy:lintVitalAnalyzeX8664Release
+> Task :baseline:lintAnalyzeDebug UP-TO-DATE
+> Task :mmkvlegacy:lintVitalReportX8664Release SKIPPED
+> Task :mmkvlegacy:lintVitalX8664Release SKIPPED
+> Task :nativelogging:lintVitalAnalyzeX8664Release
+> Task :baseline:lintAnalyzeDebugUnitTest UP-TO-DATE
+> Task :nativelogging:lintVitalReportX8664Release SKIPPED
+> Task :nativelogging:lintVitalX8664Release SKIPPED
+> Task :core:lintAnalyzeDebugAndroidTest UP-TO-DATE
+> Task :mmkvLatest:lintVitalAnalyzeX8664Release
+> Task :mmkvLatest:lintVitalReportX8664Release SKIPPED
+> Task :mmkvLatest:lintVitalX8664Release SKIPPED
+> Task :core:lintAnalyzeDebugUnitTest UP-TO-DATE
+> Task :baseline:lintReportDebug UP-TO-DATE
+> Task :baseline:lintDebug
+> Task :baseline:lint
+> Task :mmkvlegacy:packageX8664Release
+> Task :mmkvlegacy:createX8664ReleaseApkListingFileRedirect
+> Task :mmkvlegacy:assembleX8664Release
+> Task :mmkvlegacy:assembleRelease
+> Task :nativelogging:packageX8664Release
+> Task :core:lintReportDebug UP-TO-DATE
+> Task :core:lintDebug
+> Task :core:lint
+> Task :nativelogging:createX8664ReleaseApkListingFileRedirect
+> Task :nativelogging:assembleX8664Release
+> Task :nativelogging:assembleRelease
+> Task :mmkvLatest:packageX8664Release
+> Task :mmkvLatest:createX8664ReleaseApkListingFileRedirect
+> Task :mmkvLatest:assembleX8664Release
+> Task :mmkvLatest:assembleRelease
+> Task :mmkvLatest:lintAnalyzeArm64DebugAndroidTest
+> Task :mmkvLatest:lintAnalyzeArm64DebugUnitTest
+> Task :mmkvlegacy:lintAnalyzeArm64DebugAndroidTest
+> Task :mmkvlegacy:lintAnalyzeArm64Debug
+> Task :mmkvLatest:lintAnalyzeArm64Debug
+> Task :mmkvlegacy:lintAnalyzeArm64DebugUnitTest
+> Task :nativelogging:lintAnalyzeArm64DebugAndroidTest
+
+> Task :mmkvLatest:lintReportArm64Debug
+Wrote HTML report to file:///Users/fajaradisetyawan/Documents/Github/Mod/loklok-mod/compatibility-test/mmkvLatest/build/reports/lint-results-arm64Debug.html
+Wrote SARIF report to file:///Users/fajaradisetyawan/Documents/Github/Mod/loklok-mod/compatibility-test/mmkvLatest/build/reports/lint-results-arm64Debug.sarif
+
+> Task :mmkvLatest:lintArm64Debug
+> Task :mmkvLatest:lint
+
+> Task :mmkvlegacy:lintReportArm64Debug
+Wrote HTML report to file:///Users/fajaradisetyawan/Documents/Github/Mod/loklok-mod/compatibility-test/mmkvlegacy/build/reports/lint-results-arm64Debug.html
+Wrote SARIF report to file:///Users/fajaradisetyawan/Documents/Github/Mod/loklok-mod/compatibility-test/mmkvlegacy/build/reports/lint-results-arm64Debug.sarif
+
+> Task :mmkvlegacy:lintArm64Debug
+> Task :mmkvlegacy:lint
+> Task :nativelogging:lintAnalyzeArm64DebugUnitTest
+> Task :nativelogging:lintAnalyzeArm64Debug
+
+> Task :nativelogging:lintReportArm64Debug
+Wrote HTML report to file:///Users/fajaradisetyawan/Documents/Github/Mod/loklok-mod/compatibility-test/nativelogging/build/reports/lint-results-arm64Debug.html
+Wrote SARIF report to file:///Users/fajaradisetyawan/Documents/Github/Mod/loklok-mod/compatibility-test/nativelogging/build/reports/lint-results-arm64Debug.sarif
+
+> Task :nativelogging:lintArm64Debug
+> Task :nativelogging:lint
+
+BUILD SUCCESSFUL in 4s
+584 actionable tasks: 81 executed, 503 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.6.0/userguide/configuration_cache_enabling.html
